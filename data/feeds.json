@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-01T02:13:22.029976+00:00",
+  "generated_at": "2026-12-01T19:25:44.830348+00:00",
   "items": [
     {
       "id": "google-news-sae-technical-papers-2025-01-7321-effective-aperture-determination-for-efficient-vehicle-mounted-antennas-measurement-via-spherical-wave-e",
@@ -20,26 +20,6 @@
       "momentum_score": 59,
       "confidence_score": 78,
       "signal_score": 57
-    },
-    {
-      "id": "google-news-vehicle-connectivity-sensors-and-connectivity-make-autonomous-driving-smarter-embedded-com",
-      "title": "Sensors and Connectivity Make Autonomous Driving Smarter - embedded.com",
-      "summary": "Sensors and Connectivity Make Autonomous Driving Smarter &nbsp;&nbsp; embedded.com",
-      "text": "Sensors and Connectivity Make Autonomous Driving Smarter &nbsp;&nbsp; embedded.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQazVSZmJDeGFmc0V1clgzUUNLY3lGdWFhQ0hSVkpTN1oxdTUzTHdMc0VXbzk4S2k2UHJ1d09ZejE5TTJCaExsYkdXZGl2OUFzaU45aC1KOUxXaVJ1N0FIODRJby1HSS0wNlRPT0hLTHBQaHRwV2picHVsQlRPM1lfWEVXWmhjZWZNZkE?oc=5",
-      "date": "Wed, 31 Dec 2025 08:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "Control"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 66,
-      "confidence_score": 78,
-      "signal_score": 62
     },
     {
       "id": "google-news-sae-international-r-437-project-management-for-automotive-engineers-a-field-guide-sae-international",
@@ -157,6 +137,27 @@
       "signal_score": 53
     },
     {
+      "id": "google-news-software-defined-vehicles-why-platform-architecture-matters-more-than-chips-in-the-software-defined-vehicle-era-omdia",
+      "title": "Why Platform Architecture Matters More Than Chips in the Software-Defined Vehicle Era - Omdia",
+      "summary": "Why Platform Architecture Matters More Than Chips in the Software-Defined Vehicle Era &nbsp;&nbsp; Omdia",
+      "text": "Why Platform Architecture Matters More Than Chips in the Software-Defined Vehicle Era &nbsp;&nbsp; Omdia",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdHY4TTMzMFo5REVOLUtuc2dlbHUzWU1tN1hPVGRMVHVoWWdrdmhGZkNHQTAxcUt0bUJTZ0pJNFNpaHBDd0FUN2dJMV9pX2NrUVpITjc1ajBOaHlhZWdvVHJQeDdFZGY1dloxWWVRZ2JDSkR0RENzT3dUNmpHb09nRUFZQzhjLTd2d2pBZkgya0V1UkJ3NFJJWUhNMkJDbmxsWHllczQ1NUljS0Y3bzUzYXNHVjRYcHB2eW05ckt0NWhoYUlLNGUzbmZSZ24?oc=5",
+      "date": "Wed, 29 Jul 2026 07:00:00 GMT",
+      "source": "Google News · Software-Defined Vehicles",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "SDV",
+        "Semiconductors"
+      ],
+      "novelty_score": 56,
+      "momentum_score": 44,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
       "id": "google-news-software-defined-vehicles-nissan-makes-next-rogue-its-first-software-defined-vehicle-as-it-chases-tesla-chinese-rivals-automotive-news",
       "title": "Nissan makes next Rogue its first software-defined vehicle as it chases Tesla, Chinese rivals - Automotive News",
       "summary": "Nissan makes next Rogue its first software-defined vehicle as it chases Tesla, Chinese rivals &nbsp;&nbsp; Automotive News",
@@ -196,25 +197,6 @@
       "signal_score": 59
     },
     {
-      "id": "google-news-automotive-news-former-new-hampshire-kia-dealer-sentenced-for-failing-to-pay-for-customers-f-i-products-automotive-news",
-      "title": "Former New Hampshire Kia dealer sentenced for failing to pay for customers’ F&I products - Automotive News",
-      "summary": "Former New Hampshire Kia dealer sentenced for failing to pay for customers’ F&I products &nbsp;&nbsp; Automotive News",
-      "text": "Former New Hampshire Kia dealer sentenced for failing to pay for customers’ F&I products &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWHlhM1ZaOHFNUnFxTWlyU3FvdTZMX3JydUNFUmc4UXF2WC1IcTF3emppbWV2bkNBM1hVZ0hCdGVMTjBLNFR1SDA2MHZJVF8zMzljd2F4QmtfbUdvNVBNMTdudkVfb2s0ek5lUkNvVHJkdGZTRWpjM3F0OGwxQ3RtMUozNGR3emVpSXB6bWdn?oc=5",
-      "date": "Wed, 25 Nov 2026 17:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 45,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
       "id": "google-news-software-defined-vehicles-insight-segger-s-automotive-software-roadmap-targets-the-sdv-edge-techinsights",
       "title": "Insight: SEGGER’s Automotive Software Roadmap Targets the SDV Edge - TechInsights",
       "summary": "Insight: SEGGER’s Automotive Software Roadmap Targets the SDV Edge &nbsp;&nbsp; TechInsights",
@@ -233,25 +215,6 @@
       "momentum_score": 46,
       "confidence_score": 78,
       "signal_score": 55
-    },
-    {
-      "id": "google-news-automotive-news-byd-launches-first-production-car-with-foldaway-steering-wheel-automotive-news",
-      "title": "BYD launches first production car with foldaway steering wheel - Automotive News",
-      "summary": "BYD launches first production car with foldaway steering wheel &nbsp;&nbsp; Automotive News",
-      "text": "BYD launches first production car with foldaway steering wheel &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVjYtekZKN1Vfb0N5WDc4UzZpcHdRdndXN083M1ExUmU4VXNhRFlZUVNkU3NGZS1nTWdmdXJXNHM1MkU4dHExVVc3RWFDdnNIZm5KSEhyZnZnYnkyV0pXckcxcmlvZDBGWl8tWjkza2dtT1c4ZWJZOVlia2FwTjhTTFNhMA?oc=5",
-      "date": "Wed, 25 Nov 2026 13:16:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 67,
-      "confidence_score": 78,
-      "signal_score": 60
     },
     {
       "id": "mit-news-research-draining-peatlands-leaves-a-long-legacy-of-warming",
@@ -292,23 +255,24 @@
       "signal_score": 63
     },
     {
-      "id": "google-news-vehicle-connectivity-automotive-5g-in-2026-15-key-stats-driving-a-30b-market-electronics-media",
-      "title": "Automotive 5G in 2026: 15 Key Stats Driving a $30B Market - Electronics Media",
-      "summary": "Automotive 5G in 2026: 15 Key Stats Driving a $30B Market &nbsp;&nbsp; Electronics Media",
-      "text": "Automotive 5G in 2026: 15 Key Stats Driving a $30B Market &nbsp;&nbsp; Electronics Media",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zcTFSczJPcGdBTHRleDJwOVNHVEd6a2d4X0J6eVFKZ0s5dm45SGM1b3l5bXFpTkxuMFowc2RnZTZacENKU055eFRNYXNsT19NZ2lFZFRrVmNfNmJhdlY1TmluSWs4STVUVGxaR3IwcTBpSmRTUWc?oc=5",
-      "date": "Wed, 25 Feb 2026 08:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
+      "id": "google-news-software-defined-vehicles-sdv-av-technology-summit-europe-2026-automotive-iq",
+      "title": "SDV & AV Technology Summit Europe 2026 - Automotive IQ",
+      "summary": "SDV & AV Technology Summit Europe 2026 &nbsp;&nbsp; Automotive IQ",
+      "text": "SDV & AV Technology Summit Europe 2026 &nbsp;&nbsp; Automotive IQ",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wVXYwdTRrZjhKQmcwUU8yUWlLcFNRU2JQQ080VzdFeVpHQ01xR2Y5VS1QRkgzY190aGZnaTR3cGVUZU5jRS01eFJHaTEzaXRsNzdCeV9GSFpQVWJmdWFFeXRKc2hzNGxKTlpBQTFR?oc=5",
+      "date": "Wed, 25 Mar 2026 21:17:44 GMT",
+      "source": "Google News · Software-Defined Vehicles",
       "category": "AUTOMOTIVE",
       "topic": "Automotive",
       "kind_label": "RSS",
       "tags": [
-        "Automotive"
+        "Automotive",
+        "SDV"
       ],
-      "novelty_score": 42,
-      "momentum_score": 43,
+      "novelty_score": 49,
+      "momentum_score": 65,
       "confidence_score": 78,
-      "signal_score": 51
+      "signal_score": 62
     },
     {
       "id": "google-news-software-defined-vehicles-open-source-automotive-ecosystem-targets-sdvs-electronic-design",
@@ -329,6 +293,45 @@
       "momentum_score": 52,
       "confidence_score": 78,
       "signal_score": 57
+    },
+    {
+      "id": "google-news-automotive-cybersecurity-un-regulations-on-cybersecurity-and-software-updates-to-pave-the-way-for-mass-roll-out-of-connected-vehicles-unec",
+      "title": "UN Regulations on Cybersecurity and Software Updates to pave the way for mass roll out of ‎connected vehicles - UNECE",
+      "summary": "UN Regulations on Cybersecurity and Software Updates to pave the way for mass roll out of ‎connected vehicles &nbsp;&nbsp; UNECE",
+      "text": "UN Regulations on Cybersecurity and Software Updates to pave the way for mass roll out of ‎connected vehicles &nbsp;&nbsp; UNECE",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX2dYV2E5MW0yeURzNGFtNzNyWWRWSFBrNHhCUHQ0cFFHX2NPUldmSk9CZFdxb240T2l1Tm8xVGRrREcyZW9IdHdXRU5SdnhTbnhuNHFHQjNNc1UzVXc5M0pWODk4bFVvQ2hLbWVfNmlsWFVuTmpzaHRudC1mYVpTcGtvZmxRcC1wcWV1UlZVQ1FIb3RrOVNMQ0kzTFRNQkJMeVVBRFNSaWh2V1ZrT2JDNFBYR0NPb28?oc=5",
+      "date": "Wed, 24 Jun 2020 07:00:00 GMT",
+      "source": "Google News · Automotive Cybersecurity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Cybersecurity"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 50,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "google-news-bcg-automotive-decarbonization-pathways-for-the-automotive-sector-in-brazil-a-cradle-to-grave-perspective-boston-consulting-group",
+      "title": "Decarbonization Pathways for the Automotive Sector in Brazil A Cradle-to-Grave Perspective - Boston Consulting Group",
+      "summary": "Decarbonization Pathways for the Automotive Sector in Brazil A Cradle-to-Grave Perspective &nbsp;&nbsp; Boston Consulting Group",
+      "text": "Decarbonization Pathways for the Automotive Sector in Brazil A Cradle-to-Grave Perspective &nbsp;&nbsp; Boston Consulting Group",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVlnUDA5Y3ZiRUZ4eXdoSUJ3NW1mcHhZRUh4NUZ6S1l0cjVTdUlWRU9iaHM1TU02Z1JlNkd0Y3REaS1yc0xvbGxMVUlkZlNDUHpBRUVEUFQ2eEZZelhjMmFtYVB4by0tcDN3QXpWSWxRbzNJYnE5eGF5T3pwNERFMlVmbGNCSEhZc3pSSU5DeWdWOTNVVFZKMzZfMkFFRWJCWkZmcGFqNzQ1SEE5ekZ1RV9QamxvdmNNWHA3S0NnaFhKZFlP?oc=5",
+      "date": "Wed, 24 Dec 2025 12:25:31 GMT",
+      "source": "Google News · BCG Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 43,
+      "confidence_score": 78,
+      "signal_score": 51
     },
     {
       "id": "google-news-automotive-cybersecurity-unece-r155-r156-explained-automotive-cybersecurity-requirements-for-2027-automotive-iq-automotive-iq",
@@ -695,6 +698,25 @@
       "signal_score": 61
     },
     {
+      "id": "google-news-vehicle-connectivity-connected-cars-market-2033-5g-connectivity-v2x-openpr-com",
+      "title": "Connected Cars Market (2033): 5G Connectivity, V2X - openPR.com",
+      "summary": "Connected Cars Market (2033): 5G Connectivity, V2X &nbsp;&nbsp; openPR.com",
+      "text": "Connected Cars Market (2033): 5G Connectivity, V2X &nbsp;&nbsp; openPR.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeVpaUmdSbWxYRzk1ZTdUQ2stU0pPSmw0UkVKUlVpSjhabEtpWngxQmRkUHpOb2lJZXU0R2ZrcVB5b3o0VWVPeU15QktyZzdUZmh4alJWOVFzTFU3WEdXb3hJdS03c25MSldUVllKbkJqT3E3RS0tMHlnOUZsUTVKemdiVEhIY3VJeVE?oc=5",
+      "date": "Wed, 18 Nov 2026 06:41:49 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 83,
+      "confidence_score": 78,
+      "signal_score": 65
+    },
+    {
       "id": "mit-news-research-helping-ai-text-detectors-keep-up-with-changing-conditions",
       "title": "Helping AI text detectors keep up with changing conditions",
       "summary": "A more flexible training method can make AI text detectors more robust when new models emerge or AI-generated text is disguised to appear human.",
@@ -750,25 +772,6 @@
       "momentum_score": 81,
       "confidence_score": 78,
       "signal_score": 65
-    },
-    {
-      "id": "google-news-vehicle-connectivity-china-s-automotive-telematics-control-unit-sales-rise-16-yoy-in-q1-2025-as-domestic-players-gain-ground-counterpoint-",
-      "title": "China’s Automotive Telematics Control Unit Sales Rise 16% YoY in Q1 2025 as Domestic Players Gain Ground - Counterpoint Research",
-      "summary": "China’s Automotive Telematics Control Unit Sales Rise 16% YoY in Q1 2025 as Domestic Players Gain Ground &nbsp;&nbsp; Counterpoint Research",
-      "text": "China’s Automotive Telematics Control Unit Sales Rise 16% YoY in Q1 2025 as Domestic Players Gain Ground &nbsp;&nbsp; Counterpoint Research",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQalA0TUlFMDQ4UHBBUk1BTl9nM3A3elVDZ0dhUWdWWGZwWXNpYXRibW44eFU3YXhRclJUNmtCWEFCN2JJMlcySl9za21VSDFVa21MWS05UXotSVV6eUE0YVFkelRpQ040UXpJM3cxVUZRUDkybzdablR5UndPaDhsT1NmSE9tY21GZndxel96WlYxRW1acHVXVkI0RkYtd0Z6YjBrSmt3NWotcHB3UUVoM2JHYW1vQ1lVRXh1amhMS3Y4dHlGMTJCNzZ5MTVJSmNRcWNvM2s4dFFSQ29wTWgw?oc=5",
-      "date": "Wed, 18 Jun 2025 07:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 43,
-      "confidence_score": 78,
-      "signal_score": 51
     },
     {
       "id": "google-news-mckinsey-automotive-the-future-of-mobility-in-india-s-passenger-vehicle-market-mckinsey-company",
@@ -1062,25 +1065,6 @@
       "signal_score": 64
     },
     {
-      "id": "google-news-automotive-cybersecurity-legal-framework-for-ai-based-vehicle-systems-and-software-taylor-wessing",
-      "title": "Legal framework for AI-based vehicle systems and software - Taylor Wessing",
-      "summary": "Legal framework for AI-based vehicle systems and software &nbsp;&nbsp; Taylor Wessing",
-      "text": "Legal framework for AI-based vehicle systems and software &nbsp;&nbsp; Taylor Wessing",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdlhzaVVlOHNrSmdZYThGU3R2ZldDdUlXTUhPak1IQWpwUFJMQlFxVExmUDZmbVBUTFQ4WGNhQ25WeW0zOWpKNnNrZWRzRGpFUVFRczY5T0ZfMXpLR3JJUWQ0anBQMnJTaENZTGZKVC1tVjIxYjFkd1AxVTNEMndDTmdxZmg4dUVvSktxZ042amV5UEE?oc=5",
-      "date": "Wed, 11 Feb 2026 08:00:00 GMT",
-      "source": "Google News · Automotive Cybersecurity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 75,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
       "id": "google-news-bcg-automotive-changing-lanes-ev-strategies-in-the-us-europe-and-china-boston-consulting-group",
       "title": "Changing Lanes: EV Strategies in the US, Europe, and China - Boston Consulting Group",
       "summary": "Changing Lanes: EV Strategies in the US, Europe, and China &nbsp;&nbsp; Boston Consulting Group",
@@ -1098,6 +1082,25 @@
       "momentum_score": 77,
       "confidence_score": 78,
       "signal_score": 63
+    },
+    {
+      "id": "google-news-vehicle-connectivity-mini-gets-into-gear-with-transatel-to-drive-connected-car-services-computer-weekly",
+      "title": "Mini gets into gear with Transatel to drive connected car services - Computer Weekly",
+      "summary": "Mini gets into gear with Transatel to drive connected car services &nbsp;&nbsp; Computer Weekly",
+      "text": "Mini gets into gear with Transatel to drive connected car services &nbsp;&nbsp; Computer Weekly",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSko2TGZzaFIyb0ZyTXRta0VIWTNsU3NmODZ4OElIQlpQWVRzWGpIeF81SjhZbENGYjRKbFhQakJmOXZPbzV6dk1XNjFjMUhzbUdwbXpsWVVIR3hsSWFfYnVBQU5weFVuS3dJb2puYlg4TEEzWGRXbTJqSUNZMDNlY1N1UjhKaXRFZndqbGRkbTc5eFlJdkJaZldUWFVUd0Z1ZmtGUkZueVViZVpqWGN1d21R?oc=5",
+      "date": "Wed, 09 Jul 2025 07:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 69,
+      "confidence_score": 78,
+      "signal_score": 60
     },
     {
       "id": "google-news-pwc-automotive-electric-vehicle-sales-review-q4-2024-pwc-and-strategy-pwc",
@@ -1427,25 +1430,6 @@
       "signal_score": 52
     },
     {
-      "id": "google-news-vehicle-connectivity-verizon-business-launches-connected-driving-platform-about-verizon-verizon",
-      "title": "Verizon Business launches connected-driving platform | About Verizon - Verizon",
-      "summary": "Verizon Business launches connected-driving platform | About Verizon &nbsp;&nbsp; Verizon",
-      "text": "Verizon Business launches connected-driving platform | About Verizon &nbsp;&nbsp; Verizon",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOY1BQZGVXT2FaaFlJaXhGdXRQX3R3eEJCVG15cGdjYmEzZVlqVExlUlc3ZG04bkMzdm1FX3REREhDZDBXM2hPLW5KLVFZbGFuaFZwU1ZhalFyUDl6THVNem1SVVNscHgwUVBIaEw1X3V5WTZzNnZ5TFA4a2tZTXJOaEFpdzdzN043UXhVX0t1Mkw?oc=5",
-      "date": "Wed, 04 Jun 2025 07:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 49,
-      "confidence_score": 78,
-      "signal_score": 53
-    },
-    {
       "id": "mit-news-autonomous-vehicles-system-helps-humans-predict-when-self-driving-cars-will-make-mistakes",
       "title": "System helps humans predict when self-driving cars will make mistakes",
       "summary": "A new method, called CW-Net, translates the reasoning process of an autonomous vehicle’s AI system into understandable concepts that explain its behavior.",
@@ -1485,25 +1469,6 @@
       "signal_score": 55
     },
     {
-      "id": "google-news-vehicle-connectivity-on-trend-iot-now",
-      "title": "ON TREND - IoT Now",
-      "summary": "ON TREND &nbsp;&nbsp; IoT Now",
-      "text": "ON TREND &nbsp;&nbsp; IoT Now",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHc5MTg5aE8yc0tRc1JSWVNPWnNENkNFeVlqdEJqd2R0UTgzZ1ZHdjZmbnNDQ3VRZjVIdmV0TU5tUTRobkN4c2g0QkN5MjZfeEJ0RjNLVExFMTJibHFNTE5NTTFUQTlKRzd5YjgzUDNHd3BtOHdxR3piRmd3UjltTXFiZnhVTGxmenZPNm1nZVk2VHN3RWlmUmZOYw?oc=5",
-      "date": "Wed, 01 Jul 2026 07:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 48,
-      "confidence_score": 78,
-      "signal_score": 53
-    },
-    {
       "id": "google-news-deloitte-automotive-2026-global-automotive-consumer-study-deloitte",
       "title": "2026 Global Automotive Consumer Study - Deloitte",
       "summary": "2026 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
@@ -1523,10 +1488,10 @@
       "signal_score": 64
     },
     {
-      "id": "google-news-bain-mobility-m-a-in-automotive-and-mobility-finding-alternative-routes-to-the-future-bain",
-      "title": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future - Bain",
-      "summary": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future &nbsp;&nbsp; Bain",
-      "text": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future &nbsp;&nbsp; Bain",
+      "id": "google-news-bain-mobility-m-a-in-automotive-and-mobility-finding-alternative-routes-to-the-future-bain-company",
+      "title": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future - Bain & Company",
+      "summary": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future &nbsp;&nbsp; Bain & Company",
+      "text": "M&A in Automotive and Mobility: Finding Alternative Routes to the Future &nbsp;&nbsp; Bain & Company",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFByRGo1Z21GMHAxOWdOcDEybEJqNnBZeVppQVgyZDlIUm9vMlpVbDBwQUxFQXZXQm9lWFhrTjNtSVNfOS1UNkRpNHpQMGRjS0NmYTFFTHZ1ZFFOQ1Zrc1AwWXBraGRnc3RmOHc4eS1Eb1NFNG52VW5IdnE0R2J0cU0?oc=5",
       "date": "Tue, 31 Jan 2023 08:00:00 GMT",
       "source": "Google News · Bain Mobility",
@@ -1537,9 +1502,9 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 80,
+      "momentum_score": 47,
       "confidence_score": 78,
-      "signal_score": 64
+      "signal_score": 53
     },
     {
       "id": "google-news-software-defined-vehicles-software-defined-vehicle-architecture-a-guide-for-automotive-oems-the-auto-channel",
@@ -1597,25 +1562,6 @@
       "momentum_score": 40,
       "confidence_score": 78,
       "signal_score": 50
-    },
-    {
-      "id": "google-news-deloitte-automotive-electric-vehicles-deloitte",
-      "title": "Electric vehicles - Deloitte",
-      "summary": "Electric vehicles &nbsp;&nbsp; Deloitte",
-      "text": "Electric vehicles &nbsp;&nbsp; Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUlB3YWlqRmNKTGMtNkphdXY3aWFlT0NyeHMzZU12X0NuckJkVGRHTm41Z0xSd0VDVDFGWkg5VlVleGRTQ2tDQm5IenVzUTY0ZVRlS1k0RE1XS2NMajVYNl9ucElNLTRZUGpZa0tHN0R0VlRBVEVzem1WTTRDLXI0cVVQRW1FMmJKa1RzMU91dzM1eF9ORUdGdWdXdnoxUFhSSEpjZ0ZB?oc=5",
-      "date": "Tue, 28 Jul 2020 07:00:00 GMT",
-      "source": "Google News · Deloitte Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
     },
     {
       "id": "google-news-sae-international-saej0378-automotive-engineering-1978-03-01-sae-international",
@@ -1810,44 +1756,6 @@
       "signal_score": 65
     },
     {
-      "id": "google-news-automotive-news-how-a-tiny-tennessee-startup-is-helping-u-s-topple-china-s-dominance-in-vital-rare-earths-automotive-news",
-      "title": "How a tiny Tennessee startup is helping U.S. topple China’s dominance in vital rare earths - Automotive News",
-      "summary": "How a tiny Tennessee startup is helping U.S. topple China’s dominance in vital rare earths &nbsp;&nbsp; Automotive News",
-      "text": "How a tiny Tennessee startup is helping U.S. topple China’s dominance in vital rare earths &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS1R0ZVNZZ1dTMDJnRGUzX29qQXRKMTNiZ1B6MGJTcWdYaG5NOFBaLXdoRUEyMEVUZ0lOOWd1R3ozWWlwYUd4MDhLcjFMSUg4dmYxR3g5UG95MlhOYzV5MWxWeWJuRVJWMTctaXA4cDgxdGpSSG5kZUdQSVlfTnJ0ZVNtRlA?oc=5",
-      "date": "Tue, 24 Nov 2026 11:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 76,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "google-news-automotive-news-ex-vw-engineer-admits-to-insider-trading-on-rivian-deal-automotive-news",
-      "title": "Ex-VW engineer admits to insider trading on Rivian deal - Automotive News",
-      "summary": "Ex-VW engineer admits to insider trading on Rivian deal &nbsp;&nbsp; Automotive News",
-      "text": "Ex-VW engineer admits to insider trading on Rivian deal &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbEJncUhqdVkzRUowQllDamUzZEw5VjdNZl91VWpJeGZqejJsZ3VpcjFpRmFBRmtiVmxzOUhMSTdrd1V0VEQ4WWJsc25aTGJxMEJfZVowWVAzb25XN25xSHAyWTFQbHNiTUotd0M0LV9ld2VHek5kMkFENldtY19nNmV6NnZvVEtVN25z?oc=5",
-      "date": "Tue, 24 Nov 2026 09:11:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 73,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
       "id": "google-news-mckinsey-automotive-regaining-the-competitiveness-of-europe-s-industrials-the-european-way-mckinsey-company",
       "title": "Regaining the competitiveness of Europe’s industrials the European way - McKinsey & Company",
       "summary": "Regaining the competitiveness of Europe’s industrials the European way &nbsp;&nbsp; McKinsey & Company",
@@ -1903,6 +1811,25 @@
       "momentum_score": 75,
       "confidence_score": 78,
       "signal_score": 63
+    },
+    {
+      "id": "google-news-vehicle-connectivity-automotive-v2x-market-size-share-analysis-report-2035-global-market-insights-inc",
+      "title": "Automotive V2X Market Size & Share, Analysis Report 2035 - Global Market Insights Inc.",
+      "summary": "Automotive V2X Market Size & Share, Analysis Report 2035 &nbsp;&nbsp; Global Market Insights Inc.",
+      "text": "Automotive V2X Market Size & Share, Analysis Report 2035 &nbsp;&nbsp; Global Market Insights Inc.",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNX1gwa2dxbE4xOHc1cFFhbWxFVllhelM1bFdlQXdjT1piNmFNOXBERGdXaEF0a3pKNU5lUk9ud25fbGZXRUtxUVRoOVRoTE9BbWc4eklBZVNuNW5aZ01HbmlfRnpQWm5hWkZ2N0FxZlBQUGF4VUlodWxpTHlJS0JpaHdDWEJyTWhiYUVobg?oc=5",
+      "date": "Tue, 23 May 2023 13:15:44 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 55,
+      "confidence_score": 78,
+      "signal_score": 56
     },
     {
       "id": "mit-news-autonomous-vehicles-new-chip-could-help-tiny-robots-traverse-complex-environments",
@@ -2332,25 +2259,6 @@
       "signal_score": 60
     },
     {
-      "id": "google-news-vehicle-connectivity-connected-cars-5g-the-cloud-opportunities-and-risks-www-trendmicro-com",
-      "title": "Connected Cars, 5G, the Cloud: Opportunities and Risks - www.trendmicro.com",
-      "summary": "Connected Cars, 5G, the Cloud: Opportunities and Risks &nbsp;&nbsp; www.trendmicro.com",
-      "text": "Connected Cars, 5G, the Cloud: Opportunities and Risks &nbsp;&nbsp; www.trendmicro.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjZDRUo0MTJwZzZ5eWtWczVGMkYtallUUmdJRi1wLWUwSUxpaF9TeW8zSlluRUpLbzhGaTNTZERVc01ubGVGYW52b3ZvNnA5VVdnbVRweFl6MWRLZlk3NGdHUGFqNU9KVXF0dUxGblBWbFI4RUlEc0JzRklGa191QTd5ak1kWWstYmEzQTF0WHBYQ082X0JfSWtzSjluOVJ6V2c?oc=5",
-      "date": "Tue, 16 Feb 2021 08:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 84,
-      "confidence_score": 78,
-      "signal_score": 66
-    },
-    {
       "id": "google-news-software-defined-vehicles-harman-joins-sdverse-marketplace-expanding-access-to-automotive-software-and-engineering-solutions-harman-newsro",
       "title": "HARMAN Joins SDVerse Marketplace, Expanding Access to Automotive Software and Engineering Solutions - HARMAN Newsroom",
       "summary": "HARMAN Joins SDVerse Marketplace, Expanding Access to Automotive Software and Engineering Solutions &nbsp;&nbsp; HARMAN Newsroom",
@@ -2369,6 +2277,26 @@
       "momentum_score": 59,
       "confidence_score": 78,
       "signal_score": 60
+    },
+    {
+      "id": "google-news-deloitte-automotive-consumers-weigh-ev-benefits-against-practical-challenges-factors-such-as-charging-time-infrastructure-availability-and",
+      "title": "Consumers weigh EV benefits against practical challenges. Factors such as charging time, infrastructure availability and battery safety remain key considerations in EV adoption - Deloitte",
+      "summary": "Consumers weigh EV benefits against practical challenges. Factors such as charging time, infrastructure availability and battery safety remain key considerations in EV adoption &nbsp;&nbsp; Deloitte",
+      "text": "Consumers weigh EV benefits against practical challenges. Factors such as charging time, infrastructure availability and battery safety remain key considerations in EV adoption &nbsp;&nbsp; Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGk4ckdBZE1JUHpfbTl0YzJXcDVLalVUUEtFa25nTU5PODBwQTFWMGRSZDdzeTlpbEFrOEJKR2ZvSk5kdEFtNWJSbjA1alNxZVUzLXNZcGFKNmxzOHo2VGhwWC0xMDltUFhXZE5NNEgtdzFyRVVncWxvdlpvUGlGRTJQZEtaQVdUdW9pMzlCZ0FVbnpuUUQ4alhVU044X2prMl9rQi14RGVobFlQTkE?oc=5",
+      "date": "Tue, 15 Apr 2025 07:00:00 GMT",
+      "source": "Google News · Deloitte Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Energy",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Energy"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 51,
+      "confidence_score": 78,
+      "signal_score": 57
     },
     {
       "id": "google-news-vehicle-connectivity-vehicular-connectivity-c-v2x-and-5g-5g-americas",
@@ -2428,25 +2356,6 @@
       "signal_score": 56
     },
     {
-      "id": "google-news-bcg-automotive-the-future-of-buses-and-light-commercial-vehicles-is-electric-with-cost-parity-just-around-the-corner-boston-consulting-gro",
-      "title": "The Future of Buses and Light Commercial Vehicles Is Electric – With Cost Parity Just Around the Corner - Boston Consulting Group",
-      "summary": "The Future of Buses and Light Commercial Vehicles Is Electric – With Cost Parity Just Around the Corner &nbsp;&nbsp; Boston Consulting Group",
-      "text": "The Future of Buses and Light Commercial Vehicles Is Electric – With Cost Parity Just Around the Corner &nbsp;&nbsp; Boston Consulting Group",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaTNMc0ZBdktmVUNjclFlbm55ajNKX3ZyX2VaLUhXbDNtT1p6LUg2RnNoU1JGS0FVSWxCdUVlX1otSW9qLXNoR05RaTJiMXlaQ2lyeXJQRUp1LU53VW1MaGRXZ3dZaDNLYnkyczUzcnQ1MlM4NXhOajB2X1c5VlFLUk9xSkFkTkplVXcyc083ckI1UDg?oc=5",
-      "date": "Tue, 11 Oct 2022 03:13:41 GMT",
-      "source": "Google News · BCG Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 80,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
       "id": "google-news-deloitte-automotive-accelerating-the-drive-toward-a-more-sustainable-automotive-industry-deloitte",
       "title": "Accelerating the Drive Toward a More-Sustainable Automotive Industry - Deloitte",
       "summary": "Accelerating the Drive Toward a More-Sustainable Automotive Industry &nbsp;&nbsp; Deloitte",
@@ -2464,6 +2373,25 @@
       "momentum_score": 75,
       "confidence_score": 78,
       "signal_score": 63
+    },
+    {
+      "id": "google-news-deloitte-automotive-2024-global-automotive-consumer-study-deloitte",
+      "title": "2024 Global Automotive Consumer Study - Deloitte",
+      "summary": "2024 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
+      "text": "2024 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWXZ4SW9nSFdhUThYN29oLUdEQmtUVkhXNFZIQk9qTE1raXZWeU5tNGZkbEZxUGIwS050azFxYlYzU2Z4THc1R1d0dlk4S2ZnYW5hb0cxaVZPdTdpdnBsVzJQcUJvdFRWZ3NIUUY5SEt0Y2F5ZVZpR0JFTjlpUm90ZUh4MHh1TlpzQXVDbXNPYXN0akxFX050aTBBb0xtczk3ODkxeTR3?oc=5",
+      "date": "Tue, 11 Mar 2025 14:49:45 GMT",
+      "source": "Google News · Deloitte Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 71,
+      "confidence_score": 78,
+      "signal_score": 61
     },
     {
       "id": "google-news-vehicle-connectivity-75-of-cars-sold-in-2024-had-embedded-cellular-connectivity-byd-top-performer-counterpoint-research",
@@ -2542,6 +2470,26 @@
       "signal_score": 52
     },
     {
+      "id": "google-news-automotive-cybersecurity-quantitative-analysis-of-vulnerabilities-in-cloud-native-ota-pipelines-for-software-defined-vehicles-automotive-i",
+      "title": "Quantitative Analysis of Vulnerabilities in Cloud-Native OTA Pipelines for Software-Defined Vehicles | Automotive IQ - Automotive IQ",
+      "summary": "Quantitative Analysis of Vulnerabilities in Cloud-Native OTA Pipelines for Software-Defined Vehicles | Automotive IQ &nbsp;&nbsp; Automotive IQ",
+      "text": "Quantitative Analysis of Vulnerabilities in Cloud-Native OTA Pipelines for Software-Defined Vehicles | Automotive IQ &nbsp;&nbsp; Automotive IQ",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNDMyaDNlMFNBX3lQV2dBNWo4eW1qSjN2RmZrdWd6SEVxNFdOS1BoMldaZTJ2eFduU2xZQ1Z0em1Mb2tIVjVmYXZLQVM3dUpTb2phU2JVbTBfR1JUazh5MGhQQTBKNDVhWXdzY3l2ckhZUGNqT2Q0bnFyODdRdmx3SEtveUg1RGsxeDhmTzM2UFppRXlVU18xb0U0UE82dEJzX0FpeTVNR0FDaG9hT1pyYXRxM1liQmVTc2JSclQ1UEMxaldKcXZtdk12ZVFiWGk3S1g4VmVzSjJmRFIwSnJfTzl3d1VnSUVDemNRddIB8gFBVV95cUxQVmxkc0FGaXNIVEJ2bHFKZnV1WU1pbGt1aGllTVFOb1AwWm56d2ktSWk3YjFHUm5wUHJlR1ZKdWRNQjNBdk53Wl8tc3VER0NqZ0ZqaTBEblo0NnEweDczREFEeWt3bGRyX0gzRE96dklvMDN6akRsQmY0UXh2ZjI0NDhpVHE3aGRPeG9VOVFldG4waTMtVmVXU2hZakNydzNrb3ktWmhQWnNFRTZIOU53dGtGSktWdlV6WjdPWUs0V1RVdDVCZjN2TlhpWEMtdy1nRWp3U3JTLTZwTEVxdFN4d09iOXd6bUtEaTB6WjZDZENqUQ?oc=5",
+      "date": "Tue, 10 Feb 2026 08:00:00 GMT",
+      "source": "Google News · Automotive Cybersecurity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "SDV"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 70,
+      "confidence_score": 78,
+      "signal_score": 64
+    },
+    {
       "id": "google-news-mckinsey-automotive-exploring-consumer-sentiment-on-electric-vehicle-charging-mckinsey-company",
       "title": "Exploring consumer sentiment on electric-vehicle charging - McKinsey & Company",
       "summary": "Exploring consumer sentiment on electric-vehicle charging &nbsp;&nbsp; McKinsey & Company",
@@ -2598,6 +2546,25 @@
       "momentum_score": 45,
       "confidence_score": 78,
       "signal_score": 52
+    },
+    {
+      "id": "google-news-automotive-cybersecurity-automotive-t-v-s-d",
+      "title": "Automotive - TÜV SÜD",
+      "summary": "Automotive &nbsp;&nbsp; TÜV SÜD",
+      "text": "Automotive &nbsp;&nbsp; TÜV SÜD",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55UWlRSWVuNVczcTBMaXhMVlR3VFNGNk1wZ0RCS1dUckhkQVJWSlNXUllOeGZRRGtIbkZqYVRPZWhYYVFyODNVTDFZWUtRVFFSQVJYZkpsQXQxTXVEQnpEdC0zVjJzdVY1a3YtTA?oc=5",
+      "date": "Tue, 08 Mar 2022 15:58:53 GMT",
+      "source": "Google News · Automotive Cybersecurity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 59,
+      "confidence_score": 78,
+      "signal_score": 57
     },
     {
       "id": "google-news-sae-technical-papers-a-detailed-reaction-kinetics-based-calculation-tool-for-internal-combustion-engine-related-ignition-processes-sae-mob",
@@ -2677,23 +2644,24 @@
       "signal_score": 53
     },
     {
-      "id": "google-news-vehicle-connectivity-5gaa-pushes-ahead-with-first-ntn-and-5g-v2x-direct-demos-the-mobile-network",
-      "title": "5GAA pushes ahead with first NTN and 5G-V2X Direct demos - The Mobile Network",
-      "summary": "5GAA pushes ahead with first NTN and 5G-V2X Direct demos &nbsp;&nbsp; The Mobile Network",
-      "text": "5GAA pushes ahead with first NTN and 5G-V2X Direct demos &nbsp;&nbsp; The Mobile Network",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXo4eWR3SHItR2hUUldUNEFvVjc5ZDNwa1hPdVFNekt4RUZGbzhmTGlFX2RoU2JxUXhSb2w4bHRYd2FDQWdVTURrRFRLOU92dEtBV1pHZFJxRnp0UVNobFJWUU1JVFBMTzhDNUVPcWFJZ09wallBSDhLTmJSaDR0X1ZJZnNDenY0dHJDNW9qSVF5aDlaVmVuQ2NGcU4?oc=5",
-      "date": "Tue, 06 May 2025 07:00:00 GMT",
+      "id": "google-news-vehicle-connectivity-qualcomm-s-snapdragon-auto-connectivity-platform-to-bring-5g-capabilities-to-jlr-s-next-generation-modern-luxury-qual",
+      "title": "Qualcomm’s Snapdragon Auto Connectivity Platform to Bring 5G Capabilities to JLR’s Next Generation Modern Luxury - Qualcomm",
+      "summary": "Qualcomm’s Snapdragon Auto Connectivity Platform to Bring 5G Capabilities to JLR’s Next Generation Modern Luxury &nbsp;&nbsp; Qualcomm",
+      "text": "Qualcomm’s Snapdragon Auto Connectivity Platform to Bring 5G Capabilities to JLR’s Next Generation Modern Luxury &nbsp;&nbsp; Qualcomm",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1VlTDdfanEyY3NjUTRHdl9nRG1Xbmg5NXB3aGVZRDJSa2liOW41MnVoOWlPTllLUWEycXVSSlc5X2NQN3NhSHhyN29nVXJlcGc1MlFMZDh6MWswU05oQnhaT3R1bG1PT3JLck1PT05IcU5Kbmc3dW1uS0pqY3RCd3RaSHZhYmRNUVJ6VGZTaEdyR2xOaExfaXNjR1NhdWVGQnpaaFFQcS1ycF9RbElHSQ?oc=5",
+      "date": "Tue, 05 Sep 2023 07:00:00 GMT",
       "source": "Google News · Vehicle Connectivity",
       "category": "AUTOMOTIVE",
-      "topic": "Automotive",
+      "topic": "Healthcare",
       "kind_label": "RSS",
       "tags": [
-        "Automotive"
+        "Automotive",
+        "Biotech"
       ],
-      "novelty_score": 42,
-      "momentum_score": 57,
+      "novelty_score": 49,
+      "momentum_score": 60,
       "confidence_score": 78,
-      "signal_score": 56
+      "signal_score": 60
     },
     {
       "id": "google-news-mckinsey-automotive-how-charging-in-buildings-can-power-up-the-electric-vehicle-industry-mckinsey-company",
@@ -2909,6 +2877,1188 @@
       "signal_score": 62
     },
     {
+      "id": "ars-technica-forget-the-hyperbole-here-s-what-anthropic-s-encryption-paper-really-means",
+      "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+      "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "text": "New algorithm is wildly impractical. Here's why it matters anyway.",
+      "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+      "date": "Tue, 01 Dec 2026 19:17:08 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 48,
+      "confidence_score": 78,
+      "signal_score": 53
+    },
+    {
+      "id": "ars-technica-new-android-drop-makes-it-easier-to-multitask-share-photos-and-keep-up-with-email",
+      "title": "New Android drop makes it easier to multitask, share photos, and keep up with email",
+      "summary": "New features are rolling out on Android starting today.",
+      "text": "New features are rolling out on Android starting today.",
+      "link": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/",
+      "date": "Tue, 01 Dec 2026 19:00:41 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 78,
+      "confidence_score": 78,
+      "signal_score": 64
+    },
+    {
+      "id": "techcrunch-openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find",
+      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "text": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "date": "Tue, 01 Dec 2026 18:59:25 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Control"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 44,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "wired-before-you-pack-for-the-holidays-check-these-travel-tuesday-luggage-deals-2026",
+      "title": "Before You Pack for the Holidays, Check These Travel Tuesday Luggage Deals (2026)",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/travel-tuesday-deals-2026/",
+      "date": "Tue, 01 Dec 2026 18:45:02 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
+    },
+    {
+      "id": "ars-technica-jensen-huang-i-do-not-believe-that-i-ever-provided-secret-info-to-alice-huang",
+      "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+      "summary": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "text": "CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.",
+      "link": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+      "date": "Tue, 01 Dec 2026 18:40:54 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 70,
+      "confidence_score": 78,
+      "signal_score": 61
+    },
+    {
+      "id": "ars-technica-best-buy-confirms-blu-ray-discs-are-returning-to-most-of-its-stores",
+      "title": "Best Buy confirms Blu-ray discs are returning to most of its stores",
+      "summary": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "text": "Best Buy said it would stop selling physical movie discs in 2024.",
+      "link": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/",
+      "date": "Tue, 01 Dec 2026 18:30:04 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 82,
+      "confidence_score": 78,
+      "signal_score": 65
+    },
+    {
+      "id": "ars-technica-behold-the-trailer-for-amazon-mgm-s-live-action-voltron",
+      "title": "Behold, the trailer for Amazon MGM's live-action Voltron",
+      "summary": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "text": "\"Five champions to guard against evil and fashion a titan to stand before the most dire of threats.\"",
+      "link": "https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/",
+      "date": "Tue, 01 Dec 2026 18:07:21 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 62,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "techcrunch-amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust",
+      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "text": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their prompts and data with proprietary model makers.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "date": "Tue, 01 Dec 2026 17:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 41,
+      "confidence_score": 78,
+      "signal_score": 51
+    },
+    {
+      "id": "google-news-automotive-news-honda-kia-subaru-u-s-sales-edge-up-toyota-hyundai-mazda-slide-as-market-shifts-lower-automotive-news",
+      "title": "Honda, Kia, Subaru U.S. sales edge up; Toyota, Hyundai, Mazda slide as market shifts lower - Automotive News",
+      "summary": "Honda, Kia, Subaru U.S. sales edge up; Toyota, Hyundai, Mazda slide as market shifts lower &nbsp;&nbsp; Automotive News",
+      "text": "Honda, Kia, Subaru U.S. sales edge up; Toyota, Hyundai, Mazda slide as market shifts lower &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1CU191a25WblVpM1JvejVwdVZySTRnRXpmSVFKSFY3Snk1eHlkVzBEWjFhZWVaWWNrS1ZsWXA5bnBvNWl6WEhRdnVZenZPdzk1MFdJakU1aTFMdW9lcFdHMm5UcEVNWG9VRmJPMHFvbDUxdw?oc=5",
+      "date": "Tue, 01 Dec 2026 17:37:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 45,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "wired-amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date",
+      "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+      "date": "Tue, 01 Dec 2026 17:35:16 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 46,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "ars-technica-rfk-jr-announces-maha-mom-will-take-over-at-fda-as-acting-commissioner",
+      "title": "RFK Jr. announces MAHA mom will take over at FDA as acting commissioner",
+      "summary": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "text": "Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.",
+      "link": "https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/",
+      "date": "Tue, 01 Dec 2026 17:32:56 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 53,
+      "confidence_score": 78,
+      "signal_score": 55
+    },
+    {
+      "id": "techcrunch-us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court",
+      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
+      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "text": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "date": "Tue, 01 Dec 2026 17:15:52 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 58,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "techcrunch-meta-s-next-social-app-irl-is-designed-to-get-people-offline",
+      "title": "Meta’s next social app, IRL, is designed to get people offline",
+      "summary": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "text": "A new App Store listing reveals Meta’s plans for IRL, an app that helps users discover local events and make plans with friends.",
+      "link": "https://techcrunch.com/2026/12/01/metas-next-social-app-irl-is-designed-to-get-people-offline/",
+      "date": "Tue, 01 Dec 2026 17:15:28 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 76,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
+      "id": "techcrunch-google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts",
+      "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+      "summary": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "text": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+      "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+      "date": "Tue, 01 Dec 2026 16:15:38 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 54,
+      "confidence_score": 78,
+      "signal_score": 55
+    },
+    {
+      "id": "wired-get-a-grip-david-fincher-alanis-morissette-and-margaret-atwood-piss-off-their-fans-with-ai",
+      "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+      "date": "Tue, 01 Dec 2026 16:08:37 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 70,
+      "confidence_score": 78,
+      "signal_score": 61
+    },
+    {
+      "id": "techcrunch-google-expands-its-tools-for-publishers-as-search-traffic-dries-up",
+      "title": "Google expands its tools for publishers as search traffic dries up",
+      "summary": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "text": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "date": "Tue, 01 Dec 2026 16:01:24 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 64,
+      "confidence_score": 78,
+      "signal_score": 59
+    },
+    {
+      "id": "techcrunch-disney-and-hulu-officially-merge-into-one-streaming-app",
+      "title": "Disney+ and Hulu officially merge into one streaming app",
+      "summary": "Disney+ and Hulu have officially come together in one app.",
+      "text": "Disney+ and Hulu have officially come together in one app.",
+      "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+      "date": "Tue, 01 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 74,
+      "confidence_score": 78,
+      "signal_score": 62
+    },
+    {
+      "id": "techcrunch-canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments",
+      "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+      "summary": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "text": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+      "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+      "date": "Tue, 01 Dec 2026 15:18:24 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 46,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "ars-technica-is-accountability-coming-for-trump-administration-s-war-on-science",
+      "title": "Is accountability coming for Trump administration's war on science?",
+      "summary": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "text": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+      "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+      "date": "Tue, 01 Dec 2026 15:14:44 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 69,
+      "confidence_score": 78,
+      "signal_score": 60
+    },
+    {
+      "id": "techcrunch-huang-defends-china-chip-strategy-denies-national-security-violations",
+      "title": "Huang defends China chip strategy, denies national security violations",
+      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "text": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "date": "Tue, 01 Dec 2026 15:10:22 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Semiconductors",
+      "kind_label": "RSS",
+      "tags": [
+        "Semiconductors",
+        "Cybersecurity"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 56,
+      "confidence_score": 78,
+      "signal_score": 59
+    },
+    {
+      "id": "ieee-spectrum-the-inventor-of-the-erector-set-believed-toys-were-transformative",
+      "title": "The Inventor of the Erector Set Believed Toys Were Transformative",
+      "summary": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilb",
+      "text": "Alfred Carlton Gilbert was a businessman and inventor whose toy company became synonymous with making science and engineering fun. In 1913, Gilbert introduced the product that made the company famous: the Erector Set. The kit included small metal beams, gears, pulleys, and other components that could be assembled and reassembled into an endless variety of structures. Over the next few decades, the catalog of the A.C. Gilbert Co. expanded to include a range of educational kits that taught the principles of science—electricity, force and motion, light, magnetism, simple machines. In 1922, the company began offering chemistry sets; the 1950 Gilb",
+      "link": "https://spectrum.ieee.org/erector-set-inventor",
+      "date": "Tue, 01 Dec 2026 15:00:01 +0000",
+      "source": "IEEE Spectrum",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 72,
+      "confidence_score": 78,
+      "signal_score": 62
+    },
+    {
+      "id": "techcrunch-threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations",
+      "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+      "summary": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+      "text": "Threads' latest update around communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+      "link": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+      "date": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 60,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "mit-technology-review-ai-building-the-next-cognitive-network",
+      "title": "Building the next cognitive network",
+      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "text": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently unpredictable, continuous, and approximate.&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+      "date": "Tue, 01 Dec 2026 15:00:00 +0000",
+      "source": "MIT Technology Review · AI",
+      "category": "TECH",
+      "topic": "Robotics",
+      "kind_label": "RSS",
+      "tags": [
+        "Robotics"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 76,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
+      "id": "techcrunch-pure-raises-13-million-to-build-a-modern-market-for-precious-metals",
+      "title": "Pure raises $13 million to build a modern market for precious metals",
+      "summary": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "text": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+      "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+      "date": "Tue, 01 Dec 2026 14:21:59 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
+    },
+    {
+      "id": "techcrunch-khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds",
+      "title": "Khosla Ventures files to raise more than $6B across three new funds",
+      "summary": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+      "text": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+      "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+      "date": "Tue, 01 Dec 2026 14:20:50 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
+    },
+    {
+      "id": "ars-technica-earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time",
+      "title": "Earth just spent a full week above 2° C of warming for the first time",
+      "summary": "A warming planet crosses a troubling new temperature milestone.",
+      "text": "A warming planet crosses a troubling new temperature milestone.",
+      "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+      "date": "Tue, 01 Dec 2026 14:15:12 +0000",
+      "source": "Ars Technica",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 44,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "ieee-spectrum-glenn-zorpette-the-editor-who-went-to-see-for-himself",
+      "title": "Glenn Zorpette: The Editor Who Went to See for Himself",
+      "summary": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a",
+      "text": "The year 1984 started with a bang if you were into technology. Apple debuted the Macintosh. AT&T was broken up. Domain Name System (DNS) servers began to proliferate, scaling the infrastructure for the internet, just as William Gibson’s novel Neuromancer gave us language like “cyberspace” and “jacking in” to describe the communications landscape to come. It was also the year that a precocious Brown University engineering graduate named Glenn Zorpette started at this magazine fresh off a nine-month stint at the CIA. Zorpette had a taste for derring-do and his preference was, as he told me one afternoon last month, to experience adventures as a",
+      "link": "https://spectrum.ieee.org/glenn-zorpette-retires",
+      "date": "Tue, 01 Dec 2026 14:00:01 +0000",
+      "source": "IEEE Spectrum",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 74,
+      "confidence_score": 78,
+      "signal_score": 62
+    },
+    {
+      "id": "techcrunch-foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "text": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+      "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Healthcare",
+      "kind_label": "RSS",
+      "tags": [
+        "Biotech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 59,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "techcrunch-youtube-launches-year-end-recaps-for-videos-and-music",
+      "title": "YouTube launches year-end recaps for videos and music",
+      "summary": "The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.",
+      "text": "The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.",
+      "link": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+      "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 56,
+      "confidence_score": 78,
+      "signal_score": 56
+    },
+    {
+      "id": "techcrunch-yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature",
+      "title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+      "summary": "Yuka's new reviews feature gives users a way to share their opinions and recommendations about the products they buy.",
+      "text": "Yuka's new reviews feature gives users a way to share their opinions and recommendations about the products they buy.",
+      "link": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
+      "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 52,
+      "confidence_score": 78,
+      "signal_score": 54
+    },
+    {
+      "id": "wired-youtube-used-ai-to-make-your-year-end-recap-extremely-personal",
+      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+      "date": "Tue, 01 Dec 2026 14:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 78,
+      "confidence_score": 78,
+      "signal_score": 64
+    },
+    {
+      "id": "techcrunch-colossal-biosciences-unveils-2-new-dire-wolf-cubs-as-part-of-its-de-extinction-project",
+      "title": "Colossal Biosciences unveils 2 new dire wolf cubs as part of its de-extinction project",
+      "summary": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
+      "text": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
+      "link": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
+      "date": "Tue, 01 Dec 2026 13:47:39 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Healthcare",
+      "kind_label": "RSS",
+      "tags": [
+        "Biotech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 71,
+      "confidence_score": 78,
+      "signal_score": 61
+    },
+    {
+      "id": "mit-technology-review-ai-the-download-ai-s-impacts-on-cryptography-and-medicine",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "text": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptography with potential implications for algorithms that secure data against quantum&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "date": "Tue, 01 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review · AI",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 43,
+      "confidence_score": 78,
+      "signal_score": 51
+    },
+    {
+      "id": "techcrunch-amazon-is-shutting-down-its-kindle-e-book-store-in-india",
+      "title": "Amazon is shutting down its Kindle e-book store in India",
+      "summary": "Amazon is also discontinuing its e-book subscriptions and dropping support for local payment methods.",
+      "text": "Amazon is also discontinuing its e-book subscriptions and dropping support for local payment methods.",
+      "link": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+      "date": "Tue, 01 Dec 2026 13:04:43 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 84,
+      "confidence_score": 78,
+      "signal_score": 66
+    },
+    {
+      "id": "techcrunch-whoop-s-fitness-bands-can-now-detect-strength-exercises-automatically",
+      "title": "Whoop’s fitness bands can now detect strength exercises automatically",
+      "summary": "The feature is powered by the company's acquisition of Motra and will be made available to users in February.",
+      "text": "The feature is powered by the company's acquisition of Motra and will be made available to users in February.",
+      "link": "https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/",
+      "date": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 57,
+      "confidence_score": 78,
+      "signal_score": 56
+    },
+    {
+      "id": "mit-technology-review-ai-securing-the-enterprise-with-ai-detection-and-response",
+      "title": "Securing the enterprise with AI detection and response",
+      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "text": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, applications, or permissions the agent used, or whether it crossed&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "date": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "source": "MIT Technology Review · AI",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
+    },
+    {
+      "id": "google-news-automotive-news-honda-to-drop-gas-only-cr-v-accord-passport-as-it-aims-for-mostly-hybrid-u-s-lineup-by-2030s-automotive-news",
+      "title": "Honda to drop gas-only CR-V, Accord, Passport as it aims for mostly hybrid U.S. lineup by 2030s - Automotive News",
+      "summary": "Honda to drop gas-only CR-V, Accord, Passport as it aims for mostly hybrid U.S. lineup by 2030s &nbsp;&nbsp; Automotive News",
+      "text": "Honda to drop gas-only CR-V, Accord, Passport as it aims for mostly hybrid U.S. lineup by 2030s &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNemtzTkIxWWJWVTR3TEtVUGdNd1BGTjIwZGhSaVY2YS1LeW12eWhGbUpxdXlXN0dvVWdIYWFBelFibDNFOWtBY2pNLUh3MVlWMmZVRzA1OUpkcVZiUXA1MmNYZ0tQaGpFZDdKanhNY2M1RUZpdzBDRGI1NnBoalhETXViSXVtMGtoVndZQ2ZR?oc=5",
+      "date": "Tue, 01 Dec 2026 12:00:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 61,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "mit-technology-review-ai-raising-the-stakes-for-enterprise-networks-with-ai-modernization",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "text": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "date": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "source": "MIT Technology Review · AI",
+      "category": "TECH",
+      "topic": "Healthcare",
+      "kind_label": "RSS",
+      "tags": [
+        "AI",
+        "Biotech"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 53,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "wired-if-you-only-read-one-book-about-shitty-men-make-it-this",
+      "title": "If You Only Read One Book About Shitty Men, Make It This",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+      "date": "Tue, 01 Dec 2026 11:30:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 59,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "wired-hunter-schafer-and-michelle-yeoh-are-sci-fi-s-new-favorite-duo",
+      "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+      "date": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 63,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "wired-the-inside-story-of-how-blade-runner-2099-re-creates-one-of-sci-fi-s-most-iconic-worlds",
+      "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+      "date": "Tue, 01 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 82,
+      "confidence_score": 78,
+      "signal_score": 65
+    },
+    {
+      "id": "google-news-software-defined-vehicles-software-defined-vehicle-trends-six-changes-for-2027-cubic3",
+      "title": "Software-defined vehicle trends: six changes for 2027 - Cubic3",
+      "summary": "Software-defined vehicle trends: six changes for 2027 &nbsp;&nbsp; Cubic3",
+      "text": "Software-defined vehicle trends: six changes for 2027 &nbsp;&nbsp; Cubic3",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OeVRXeC1OckhQOW85b1ZRSkc5bHdZOVhUcURGZDJ3aFdhOER5RVJTcFpHZzE4c2xNR3VwRTROZzUtaUFkNlJndkY3S3YzN2xmaS04V2NxY2pMcjJxejlyMHhZT09Qci12T3p0ag?oc=5",
+      "date": "Tue, 01 Dec 2026 10:47:49 GMT",
+      "source": "Google News · Software-Defined Vehicles",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "SDV"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 81,
+      "confidence_score": 78,
+      "signal_score": 67
+    },
+    {
+      "id": "wired-congress-wants-to-know-what-jensen-huang-knew-and-when",
+      "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+      "date": "Tue, 01 Dec 2026 10:30:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 70,
+      "confidence_score": 78,
+      "signal_score": 61
+    },
+    {
+      "id": "mit-technology-review-ai-anthropic-s-bombshell-cryptography-breakthrough-is-kind-of-fine-actually",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+      "text": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "date": "Tue, 01 Dec 2026 10:25:16 +0000",
+      "source": "MIT Technology Review · AI",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Cybersecurity"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 82,
+      "confidence_score": 78,
+      "signal_score": 65
+    },
+    {
+      "id": "google-news-automotive-news-ford-to-end-vehicle-production-at-cologne-plant-cut-2-300-jobs-automotive-news",
+      "title": "Ford to end vehicle production at Cologne plant, cut 2,300 jobs - Automotive News",
+      "summary": "Ford to end vehicle production at Cologne plant, cut 2,300 jobs &nbsp;&nbsp; Automotive News",
+      "text": "Ford to end vehicle production at Cologne plant, cut 2,300 jobs &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzVVFMcDAwWE16TUd1SWpnazhCMGlqNlJEcm0zZnJNb3REVUpfdElTZmJBaF9RZk9iLUVRR1RNa25tUTlPa3lWTlpwMkRYY3hIdVpOcVg1TVFJd2UwNklYdDB2SnNQZmo2Qlp6OUdOQUliYnEzdkxldzlGdw?oc=5",
+      "date": "Tue, 01 Dec 2026 10:12:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 55,
+      "confidence_score": 78,
+      "signal_score": 56
+    },
+    {
+      "id": "wired-ikea-flips-out-with-a-new-71-kulturell-speaker",
+      "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+      "date": "Tue, 01 Dec 2026 09:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 68,
+      "confidence_score": 78,
+      "signal_score": 60
+    },
+    {
+      "id": "techcrunch-india-leads-soket-s-27m-round-after-vcs-balked-at-its-ai-model-ambitions",
+      "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+      "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "text": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+      "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "date": "Tue, 01 Dec 2026 08:30:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 62,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "techcrunch-ai-rollup-startup-aries-global-lands-500m-in-nondilutive-funding-from-general-catalyst",
+      "title": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "text": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
+      "link": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "date": "Tue, 01 Dec 2026 08:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Healthcare",
+      "kind_label": "RSS",
+      "tags": [
+        "Biotech",
+        "Materials"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 83,
+      "confidence_score": 78,
+      "signal_score": 68
+    },
+    {
+      "id": "wired-loop-earplugs-discount-codes-25-off",
+      "title": "Loop Earplugs Discount Codes: 25% Off",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/loop-earplugs-discount-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 60,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
+      "id": "wired-uber-eats-promo-codes-15-off-december-2026",
+      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/uber-eats-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 80,
+      "confidence_score": 78,
+      "signal_score": 64
+    },
+    {
+      "id": "wired-columbia-promo-codes-15-off-december-2026",
+      "title": "Columbia Promo Codes: 15% Off | December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/columbia-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 67,
+      "confidence_score": 78,
+      "signal_score": 60
+    },
+    {
+      "id": "wired-norton-coupon-codes-up-to-58-off",
+      "title": "Norton Coupon Codes: Up to 58% Off",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/norton-coupon-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 44,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
+      "id": "wired-valvoline-coupons-and-promo-codes-for-december-2026",
+      "title": "Valvoline Coupons and Promo Codes for December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/valvoline-coupons/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 66,
+      "confidence_score": 78,
+      "signal_score": 59
+    },
+    {
+      "id": "wired-hungryroot-coupon-codes-30-off-this-december-2026",
+      "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/hungryroot-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 51,
+      "confidence_score": 78,
+      "signal_score": 54
+    },
+    {
+      "id": "wired-nzxt-discount-codes-50-off-in-december-2026",
+      "title": "NZXT Discount Codes: 50% Off in December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/nzxt-discount-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 76,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
+      "id": "wired-google-workspace-promo-codes-14-off-for-december-2026",
+      "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/google-workspace-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 50,
+      "confidence_score": 78,
+      "signal_score": 54
+    },
+    {
+      "id": "wired-coleman-promo-codes-and-deals-up-to-75-off-in-december-2026",
+      "title": "Coleman Promo Codes and Deals: Up to 75% Off in December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/coleman-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 57,
+      "confidence_score": 78,
+      "signal_score": 56
+    },
+    {
+      "id": "wired-hulu-promo-codes-discounts-20-off-in-december-2026",
+      "title": "Hulu Promo Codes & Discounts: 20% Off in December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/hulu-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
+    },
+    {
+      "id": "wired-30-off-tempur-pedic-promo-codes-december-2026",
+      "title": "30% Off Tempur-Pedic Promo Codes | December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/tempur-pedic-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 53,
+      "confidence_score": 78,
+      "signal_score": 55
+    },
+    {
+      "id": "wired-h-r-block-coupon-25-off-diy-tax-pro-assist",
+      "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/hr-block-coupon/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 47,
+      "confidence_score": 78,
+      "signal_score": 53
+    },
+    {
+      "id": "wired-target-promo-code-50-off-december-2026",
+      "title": "Target Promo Code: $50 Off | December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/target-promo-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 75,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
+      "id": "wired-petlibro-offers-30-off-in-december-2026",
+      "title": "Petlibro Offers: 30% Off in December 2026",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/petlibro-discount-code/",
+      "date": "Tue, 01 Dec 2026 06:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 77,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
       "id": "wired-los-angeles-faces-an-extreme-amount-of-water-from-a-massive-storm",
       "title": "Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm",
       "summary": "Source item available; open the source for details.",
@@ -2928,23 +4078,23 @@
       "signal_score": 65
     },
     {
-      "id": "wired-save-up-to-40-on-wired-s-favorite-carry-ons-and-packing-essentials",
-      "title": "Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/cyber-monday-travel-deals-11-30-2026/",
-      "date": "Tue, 01 Dec 2026 00:13:12 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
+      "id": "mit-news-research-new-study-improves-error-correction-in-quantum-systems",
+      "title": "New study improves error correction in quantum systems",
+      "summary": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+      "text": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+      "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+      "date": "Tue, 01 Dec 2026 00:00:00 -0500",
+      "source": "MIT News · Research",
+      "category": "SCIENCE",
+      "topic": "Science",
       "kind_label": "RSS",
       "tags": [
-        "Tech"
+        "Science"
       ],
       "novelty_score": 42,
-      "momentum_score": 49,
+      "momentum_score": 74,
       "confidence_score": 78,
-      "signal_score": 53
+      "signal_score": 62
     },
     {
       "id": "google-news-sae-technical-papers-the-new-china-automotive-engineering-research-institute-co-ltd-full-scale-aero-acoustic-wind-tunnel-sae-mobilus",
@@ -3065,13 +4215,13 @@
       "signal_score": 64
     },
     {
-      "id": "google-news-automotive-news-nissan-canada-partners-with-ebay-to-make-sourcing-parts-accessories-easier-automotive-news",
-      "title": "Nissan Canada partners with eBay to make sourcing parts, accessories easier - Automotive News",
-      "summary": "Nissan Canada partners with eBay to make sourcing parts, accessories easier &nbsp;&nbsp; Automotive News",
-      "text": "Nissan Canada partners with eBay to make sourcing parts, accessories easier &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkl5aGhIaUViT05RbEdtaVlTaXNxdFY5WmhOVmJvZ1ZTWnZwOEpMdkRfTjJaVnRxQVNwWGVMTHMtR3VMenk3bG1kemVtZ09zY0t0OGEzZzVlTS1EZjFXOEtabG9ja1hnRzNmeFdTcnk0ekV6c2xDb3ZwcWktYlR3NkF2dTJpeGJyVFQtajh1dzhzUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 19:20:00 GMT",
-      "source": "Google News · Automotive News",
+      "id": "google-news-vehicle-connectivity-connectivity-the-key-to-smart-cars-valeo",
+      "title": "Connectivity, the key to smart cars - Valeo",
+      "summary": "Connectivity, the key to smart cars &nbsp;&nbsp; Valeo",
+      "text": "Connectivity, the key to smart cars &nbsp;&nbsp; Valeo",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fdUZ4ZUtWQXpFTnJwQVRyczBQdWVDMUJ1WmtyQ3I3U2lEaW5BZDc2Z3Q0NVZDNU5pX3BLdWxjYUdEekYwSEhxdEdES2p1ZTM2MXlubmZOTVVWZw?oc=5",
+      "date": "Thu, 27 Mar 2025 23:33:23 GMT",
+      "source": "Google News · Vehicle Connectivity",
       "category": "AUTOMOTIVE",
       "topic": "Automotive",
       "kind_label": "RSS",
@@ -3079,86 +4229,9 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 83,
+      "momentum_score": 49,
       "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "ars-technica-ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again",
-      "title": "Ford unveils the GT41 as it hopes to win Le Mans again",
-      "summary": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "text": "Ford enters the World Endurance Championship in 2027 with the new prototype.",
-      "link": "https://arstechnica.com/cars/2026/11/ford-unveils-the-gt41-as-it-hopes-to-win-le-mans-again/",
-      "date": "Thu, 26 Nov 2026 18:00:29 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 40,
-      "confidence_score": 78,
-      "signal_score": 50
-    },
-    {
-      "id": "google-news-automotive-news-premier-ford-unifor-call-for-automaker-exemption-from-tailpipe-compliance-penalties-automotive-news",
-      "title": "Premier Ford, Unifor call for automaker exemption from tailpipe compliance penalties - Automotive News",
-      "summary": "Premier Ford, Unifor call for automaker exemption from tailpipe compliance penalties &nbsp;&nbsp; Automotive News",
-      "text": "Premier Ford, Unifor call for automaker exemption from tailpipe compliance penalties &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTjFLZjlVV2RNb21NZ3FidHhmWkUtVThvSWtQSU1PMk95OVlWT3VRNnJ1OW53M2VKLU5vZmZGZ1lESmtvYWdvaTlJdTZreGRyNXNpYUZCUTJlYW96MlZGS3FRSzlLcWw0QjQ2QW9zdTZBSWk0WS1ZYU1GWkN3YW04WXM1U3FudWlYTUt2d1k0TVFMN21aUnRqLWdR?oc=5",
-      "date": "Thu, 26 Nov 2026 17:58:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 83,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "google-news-automotive-news-half-of-used-car-buyers-have-loans-of-84-months-or-more-nearly-double-2019-rate-automotive-news",
-      "title": "Half of used-car buyers have loans of 84 months or more, nearly double 2019 rate - Automotive News",
-      "summary": "Half of used-car buyers have loans of 84 months or more, nearly double 2019 rate &nbsp;&nbsp; Automotive News",
-      "text": "Half of used-car buyers have loans of 84 months or more, nearly double 2019 rate &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9wV0xSQjBrakZiODhRU0ZiZzMwSWhhUzZZbGpKbnBxNlNDTW8wNEJHSTlRMG0xWlZYWEhnMFB5UF9uTnNybFdfenNJWldQbTBDWVh3YWw2SmFsczVXTGdDclJPMGZPSFV2dGMwa0NWTUY5N1NNYkhPQjRVWmU?oc=5",
-      "date": "Thu, 26 Nov 2026 16:28:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 55,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "google-news-automotive-news-why-data-not-distance-may-determine-winners-in-autonomous-driving-automotive-news",
-      "title": "Why data, not distance, may determine winners in autonomous driving - Automotive News",
-      "summary": "Why data, not distance, may determine winners in autonomous driving &nbsp;&nbsp; Automotive News",
-      "text": "Why data, not distance, may determine winners in autonomous driving &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHem93SFVRQXJ5OTdlSXNqY0xwTWpGY054cmdBVThPNU9LRXVRdHItSjhuLUV0MUZlQUM5a3NVM3AtWHZJZDM5ZHpLaVlIVFdOUi1fOEdybDZCck42Sk1pTDZPaUt4OGxOazFUUFdVRlpBX2dwSExjaFRXem1SUXM?oc=5",
-      "date": "Thu, 26 Nov 2026 15:02:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "Control"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 75,
-      "confidence_score": 78,
-      "signal_score": 65
+      "signal_score": 53
     },
     {
       "id": "google-news-automotive-news-audi-turns-the-car-into-a-mobile-office-with-teams-ready-ai-agent-automotive-news",
@@ -3199,101 +4272,23 @@
       "signal_score": 58
     },
     {
-      "id": "mit-technology-review-ai-the-download-better-bionic-hands-and-ai-s-natural-gas-boom",
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;",
-      "text": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The next generation of bionic hands is here—and they can feel Avi Davidson lost his left hand as a teenager. Since then, he&#8217;s cycled through a few prosthetics. But his latest&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "date": "Thu, 26 Nov 2026 13:10:00 +0000",
-      "source": "MIT Technology Review · AI",
+      "id": "ieee-spectrum-how-engineers-designed-a-mission-to-one-of-jupiter-s-icy-moons",
+      "title": "How Engineers Designed a Mission to One of Jupiter’s Icy Moons",
+      "summary": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he spoke to IEEE Spectrum about designing and flying the Europa Clipper . Tim Larson Tim Larson is the project manager for NASA’s Europa Clipper mission. He has been at the Jet Propulsion Laboratory in Pasadena, Calif., for over 35 years. Why take such a ",
+      "text": "On 3 December 2026, a 30.5-meter-wide space probe will slingshot past Earth, picking up the speed it needs to reach Jupiter in 2030. The Europa Clipper is designed to investigate Jupiter’s enigmatic moon Europa and look for places that could support life in the ocean beneath the moon’s thick shell of ice. Tim Larson is the project manager for the mission at the Jet Propulsion Laboratory, and he spoke to IEEE Spectrum about designing and flying the Europa Clipper . Tim Larson Tim Larson is the project manager for NASA’s Europa Clipper mission. He has been at the Jet Propulsion Laboratory in Pasadena, Calif., for over 35 years. Why take such a ",
+      "link": "https://spectrum.ieee.org/jupiter-europa-clipper-mission-jpl",
+      "date": "Thu, 26 Nov 2026 14:00:02 +0000",
+      "source": "IEEE Spectrum",
       "category": "TECH",
-      "topic": "Healthcare",
+      "topic": "Tech",
       "kind_label": "RSS",
       "tags": [
-        "Biotech"
+        "Tech"
       ],
       "novelty_score": 42,
       "momentum_score": 43,
       "confidence_score": 78,
       "signal_score": 51
-    },
-    {
-      "id": "google-news-automotive-news-volvo-puts-humanoid-robots-to-work-at-belgium-plant-as-automakers-chase-factory-automation-automotive-news",
-      "title": "Volvo puts humanoid robots to work at Belgium plant as automakers chase factory automation - Automotive News",
-      "summary": "Volvo puts humanoid robots to work at Belgium plant as automakers chase factory automation &nbsp;&nbsp; Automotive News",
-      "text": "Volvo puts humanoid robots to work at Belgium plant as automakers chase factory automation &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9oWjgwR3VhLUdIMy11bFhtamc3Sk5aNVFEcDZmOWhaS0JObmF5Q21XZWRUbVhWNnlHNWN6cGVScU1yVFFqNVJ6VnpoS3IySDVocm5Zam40bDgxNmJGaE9Tajd2LTRRRkliNHVld1J6RDM3bzNnLWRPVzY2d1dXdw?oc=5",
-      "date": "Thu, 26 Nov 2026 11:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Robotics",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "Robotics"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 65,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "google-news-automotive-news-xpeng-says-its-humanoid-robot-will-cost-the-same-as-an-ev-automotive-news",
-      "title": "Xpeng says its humanoid robot will cost the same as an EV - Automotive News",
-      "summary": "Xpeng says its humanoid robot will cost the same as an EV &nbsp;&nbsp; Automotive News",
-      "text": "Xpeng says its humanoid robot will cost the same as an EV &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX3ZHRVlQVEo1UUJ4S1FzbkxLMjNLVkk5d205bDBTZDQwRkJoUDA4b0p1bUw3SWVZU1N0YkpCdEthajR2Vk1XYUotYVI3SGF4Mm12VElWR2otUXd5Q09zSGo1YTRSRHptWFJ5VVJrVEpReTgwVEh6eVkyNDZhOUVTaE1uZWwwNkR1LTB6TGxrdw?oc=5",
-      "date": "Thu, 26 Nov 2026 10:52:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Robotics",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "Robotics"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 44,
-      "confidence_score": 78,
-      "signal_score": 54
-    },
-    {
-      "id": "google-news-university-automotive-research-china-automotive-engineering-research-institute-co-ltd-601965-ss-yahoo-finance-uk",
-      "title": "China Automotive Engineering Research Institute Co., Ltd. (601965.SS) - Yahoo Finance UK",
-      "summary": "China Automotive Engineering Research Institute Co., Ltd. (601965.SS) &nbsp;&nbsp; Yahoo Finance UK",
-      "text": "China Automotive Engineering Research Institute Co., Ltd. (601965.SS) &nbsp;&nbsp; Yahoo Finance UK",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rUlhwMFRXN3ZKam1xQm5EYzlRV1J6RUVsczEzd25PR090VnVVT3kxVHB4ejZVT0hjQTVLSExWRFVRbHRUU3E3dUJkWHpWaWhPeHQzRk5mS0NqN0QyZ1kzNGtRX0FSRlRKZFkzV0NuUQ?oc=5",
-      "date": "Thu, 26 Nov 2026 09:59:59 GMT",
-      "source": "Google News · University Automotive Research",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 62,
-      "confidence_score": 78,
-      "signal_score": 58
-    },
-    {
-      "id": "mit-technology-review-ai-the-next-generation-of-bionic-hands-is-here-and-they-can-feel",
-      "title": "The next generation of bionic hands is here—and they can feel",
-      "summary": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#8230;",
-      "text": "Avi Davidson lost his left hand as a teenager. Since then, he’s cycled through a few prosthetics. But his latest is different—it’s wired up to nerves in the upper part of his forearm and allows him to feel pressure. For the first time in years, he can use his left limb to handle delicate objects&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/26/1149923/the-next-generation-of-bionic-hands-is-here-and-they-can-feel/",
-      "date": "Thu, 26 Nov 2026 09:59:00 +0000",
-      "source": "MIT Technology Review · AI",
-      "category": "TECH",
-      "topic": "Healthcare",
-      "kind_label": "RSS",
-      "tags": [
-        "Biotech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 44,
-      "confidence_score": 78,
-      "signal_score": 52
     },
     {
       "id": "google-news-deloitte-automotive-electric-vehicle-lease-returns-market-analysis-deloitte",
@@ -3353,24 +4348,24 @@
       "signal_score": 52
     },
     {
-      "id": "google-news-software-defined-vehicles-what-exactly-is-a-software-defined-vehicle-autoweek",
-      "title": "What, Exactly, Is a Software-Defined Vehicle? - Autoweek",
-      "summary": "What, Exactly, Is a Software-Defined Vehicle? &nbsp;&nbsp; Autoweek",
-      "text": "What, Exactly, Is a Software-Defined Vehicle? &nbsp;&nbsp; Autoweek",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbXJXUWgxNERpMXV0bExSTlpzUGtVZ2ctOF9sMUVHbHgwVVV1Q2ljV0ZrODdLWGtpbXFVSHlQcnlSeTc2Yml3RUlpMVhwZjFUQjN3WXJ6UUdlNVUtU1NmaWp1VHVGUnhlQ0c4S3U3ODVGdkhJSG52bU1NYnFORW5YQQ?oc=5",
-      "date": "Thu, 23 Apr 2026 07:00:00 GMT",
-      "source": "Google News · Software-Defined Vehicles",
+      "id": "google-news-vehicle-connectivity-accelerating-c-v2x-toward-5g-for-autonomous-driving-video-qualcomm",
+      "title": "Accelerating C-V2X toward 5G for autonomous driving [video] - Qualcomm",
+      "summary": "Accelerating C-V2X toward 5G for autonomous driving [video] &nbsp;&nbsp; Qualcomm",
+      "text": "Accelerating C-V2X toward 5G for autonomous driving [video] &nbsp;&nbsp; Qualcomm",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT00yMC1Od09DMnBOTmgtbWxSc01KUEJING9rZGRqVmZ4REZlUC03RlQwc3lENlU0cDVSMU42c3lrbW40UmtBRnN2cTRQZmJLUGplcERndTQxR1JWcUYzdmY4QVpHVHUyUWxBTkJ0NXowSk5yalhpUVJzMEFTWi1mdkUzWkk4Q0ktNGQ0T1ZfQjlXVGs?oc=5",
+      "date": "Thu, 23 Feb 2017 08:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
       "category": "AUTOMOTIVE",
       "topic": "Automotive",
       "kind_label": "RSS",
       "tags": [
         "Automotive",
-        "SDV"
+        "Control"
       ],
       "novelty_score": 49,
-      "momentum_score": 65,
+      "momentum_score": 46,
       "confidence_score": 78,
-      "signal_score": 62
+      "signal_score": 55
     },
     {
       "id": "google-news-university-automotive-research-u-m-to-improve-pedestrian-vehicle-safety-at-intersections-with-5-66-million-from-u-s-dot-michigan-engineeri",
@@ -3390,25 +4385,6 @@
       "momentum_score": 42,
       "confidence_score": 78,
       "signal_score": 51
-    },
-    {
-      "id": "google-news-vehicle-connectivity-driving-the-future-how-5g-is-pioneering-the-automotive-industry-telecomtv",
-      "title": "Driving the future: How 5G is pioneering the automotive industry - TelecomTV",
-      "summary": "Driving the future: How 5G is pioneering the automotive industry &nbsp;&nbsp; TelecomTV",
-      "text": "Driving the future: How 5G is pioneering the automotive industry &nbsp;&nbsp; TelecomTV",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1B5dlZjZExFQ0NmWWk5UFVVZ1poMUswcVJ6OHJPeTEzN0VEdXRkbVdEOU9wX251NVFzd2lJV01YS1lvSUZfWnEzc25UWmUtamhMb1lMcjRaTnZTc0VHdDd2a2hjOS1oZlZEQ0ROMTNtVHd3bVVwY0VCSWR1Z0ZCTmtHbGM5SHN3YVI5bmZHSFlXX1hHRDJDU0dTSmg1NS1CdTh3QTNCMzZpbDFqazZFWUZGb3Y3QdIBuwFBVV95cUxQcDExZG5ITEJSV0VSb1FBN2t0MTlrTjJZZ0FZdGpnT2pjamliNzJjNHphMEExRWRrNzUwMm5EUkxjZjVUckR2SGdBbHNGQ1BzUllYODZmQmFwdDNBS0Y4RmRpTmJfYndBNUpWTzBISjdRb1JvdVZjUHdHcHkwQzZ3QjJyXzFrdHNWZHFzaDI1YWw4MmRFcW5HVXNraW85b1ZHdEprbjFJallFN29hbk9ZYWpyTEFpNm1STWRV?oc=5",
-      "date": "Thu, 21 Aug 2025 07:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 58,
-      "confidence_score": 78,
-      "signal_score": 57
     },
     {
       "id": "mit-news-electric-vehicles-rooftop-panels-ev-chargers-and-smart-thermostats-could-chip-in-to-boost-power-grid-resilience",
@@ -3659,10 +4635,29 @@
       "signal_score": 58
     },
     {
-      "id": "google-news-bain-mobility-bain-company-s-new-report-examines-the-future-of-electric-vehicles-in-the-middle-east-a-54-billion-opportunity-by-2035-bain",
-      "title": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 - Bain",
-      "summary": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 &nbsp;&nbsp; Bain",
-      "text": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 &nbsp;&nbsp; Bain",
+      "id": "google-news-university-automotive-research-university-of-michigan-auto-lab-gets-26m-makeover-for-ev-push-crain-s-detroit-business",
+      "title": "University of Michigan auto lab gets $26M makeover for EV push - Crain's Detroit Business",
+      "summary": "University of Michigan auto lab gets $26M makeover for EV push &nbsp;&nbsp; Crain's Detroit Business",
+      "text": "University of Michigan auto lab gets $26M makeover for EV push &nbsp;&nbsp; Crain's Detroit Business",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPekpBeWNad2lTRkY5V3BKWVlPbEY0X0xLbDkzOHA4dmk2RkstOXBzeW9MVlg5Wm9yUHNzWlpTZzlqQ2loNGNMQjlmQURBS3NWT1lGdmRzSW5hYWRaUmtYSm41bFhBbWtyekJlNWpZaDVNMDRkZ3oxTzdGYjJxSFpQNzByNUViQTl5XzRhaVhOSHBFd2ZMVmYzTVNIb2J5dW8?oc=5",
+      "date": "Thu, 17 Sep 2026 07:00:00 GMT",
+      "source": "Google News · University Automotive Research",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 80,
+      "confidence_score": 78,
+      "signal_score": 64
+    },
+    {
+      "id": "google-news-bain-mobility-bain-company-s-new-report-examines-the-future-of-electric-vehicles-in-the-middle-east-a-54-billion-opportunity-by-2035-bain-",
+      "title": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 - Bain & Company",
+      "summary": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 &nbsp;&nbsp; Bain & Company",
+      "text": "Bain & Company’s New Report Examines the Future of Electric Vehicles in the Middle East: A $54 Billion Opportunity by 2035 &nbsp;&nbsp; Bain & Company",
       "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOX2dkM3Y3R0w3dGdQWHhyalJsUS1aWk5vUV9saWZjSjFMS0N1OEhUOV9qby1lQ01DOUNUYlVUVUZoSGZtQ2VFdkdfaC1LdmdjTWVXSm12Q1pjZkRVRGZRUjdPUnFncFdpUTR6ZzZHbGhyVE9lU0VqUG1xVklYLWszOWd2YVo2bTVUZHdYemZUQnZvSHFmWURDYUMtVXNCYWRSWVplSG0wNFExR1dkbVJJR1FmRk1QX2NNTjRkS3RtSW9DeDNwRWdtbTVEdHZfTGxJU0hPckhuSzZ1MW1YLXR5WWhoOW0ybHJEMncyOXB6cnRGWGI0ZUtETkMtY0gwckhkRVNFZXNzcFhiQ0dMdHc0c0lXRDJya0JUVU1SUw?oc=5",
       "date": "Thu, 17 Oct 2024 07:00:00 GMT",
       "source": "Google News · Bain Mobility",
@@ -3673,9 +4668,9 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 78,
+      "momentum_score": 50,
       "confidence_score": 78,
-      "signal_score": 64
+      "signal_score": 54
     },
     {
       "id": "google-news-deloitte-automotive-2025-global-automotive-consumer-study-deloitte",
@@ -3773,25 +4768,6 @@
       "signal_score": 51
     },
     {
-      "id": "google-news-vehicle-connectivity-5g-in-the-automotive-industry-real-world-uses-and-benefits-techtarget",
-      "title": "5G in the automotive industry: Real-world uses and benefits - TechTarget",
-      "summary": "5G in the automotive industry: Real-world uses and benefits &nbsp;&nbsp; TechTarget",
-      "text": "5G in the automotive industry: Real-world uses and benefits &nbsp;&nbsp; TechTarget",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSDRFTEREVVlCTzVlTWU4OW1xdHctT0R5WXpEWVRSTURtMnRSamtTUXJvZ2J2bVllY2ZwLVJJTUhVblNVaE5qWF96ZGZiUHpQNV9aZWNLcXRPTktwMlp1cG5RSVV3bGVQTUZuUVpwYXN5cHpDem1LMmZYNlpwakYwajVUMHduTTdkaEV6RzliNGluX05WVHMtSzFRWjd6MU0?oc=5",
-      "date": "Thu, 13 Nov 2025 08:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 76,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
       "id": "google-news-bcg-automotive-powering-the-future-unlocking-battery-electric-vehicle-sustainability-through-strategic-battery-sourcing-boston-consulting-",
       "title": "Powering the Future: Unlocking Battery Electric Vehicle Sustainability Through Strategic Battery Sourcing - Boston Consulting Group",
       "summary": "Powering the Future: Unlocking Battery Electric Vehicle Sustainability Through Strategic Battery Sourcing &nbsp;&nbsp; Boston Consulting Group",
@@ -3810,25 +4786,6 @@
       "momentum_score": 47,
       "confidence_score": 78,
       "signal_score": 56
-    },
-    {
-      "id": "mit-news-engineering-addressing-nuclear-challenges-from-radiation-detection-to-power-in-space",
-      "title": "Addressing nuclear challenges, from radiation detection to power in space",
-      "summary": "Assistant Professor Jake Hecla is developing tools to cool space-based reactors, detect the presence of nuclear weapons, and better understand emerging nuclear technologies.",
-      "text": "Assistant Professor Jake Hecla is developing tools to cool space-based reactors, detect the presence of nuclear weapons, and better understand emerging nuclear technologies.",
-      "link": "https://news.mit.edu/2026/addressing-nuclear-challenges-jake-hecla-1112",
-      "date": "Thu, 12 Nov 2026 17:10:00 -0500",
-      "source": "MIT News · Engineering",
-      "category": "TECH",
-      "topic": "Energy",
-      "kind_label": "RSS",
-      "tags": [
-        "Energy"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 60,
-      "confidence_score": 78,
-      "signal_score": 57
     },
     {
       "id": "google-news-software-defined-vehicles-why-sdv-success-depends-on-the-entire-vehicle-lifecycle-automotive-news",
@@ -4159,6 +5116,27 @@
       "signal_score": 53
     },
     {
+      "id": "google-news-automotive-cybersecurity-curbing-automotive-cybersecurity-attacks-semiconductor-engineering",
+      "title": "Curbing Automotive Cybersecurity Attacks - Semiconductor Engineering",
+      "summary": "Curbing Automotive Cybersecurity Attacks &nbsp;&nbsp; Semiconductor Engineering",
+      "text": "Curbing Automotive Cybersecurity Attacks &nbsp;&nbsp; Semiconductor Engineering",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwYkQ5SUJaa2ZQZ0FqYjJ0VXRmYlBuOWhqaEFrb2xudUx0R3F1Zm9vMlAydDlmcUhaaWJTMWIxOUJtZmxnaWZnclRybDJIVXVMUVFHOWI3V2FhS2pXS2x3dk41RVFDNUFpM0NjSkhoY3FWVTNjMUY5UQ?oc=5",
+      "date": "Thu, 06 Jul 2023 07:00:00 GMT",
+      "source": "Google News · Automotive Cybersecurity",
+      "category": "AUTOMOTIVE",
+      "topic": "Semiconductors",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Semiconductors",
+        "Cybersecurity"
+      ],
+      "novelty_score": 56,
+      "momentum_score": 60,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
       "id": "google-news-pwc-automotive-powertrain-study-2025-pwc",
       "title": "Powertrain study 2025 - PwC",
       "summary": "Powertrain study 2025 &nbsp;&nbsp; PwC",
@@ -4236,26 +5214,6 @@
       "signal_score": 63
     },
     {
-      "id": "ieee-spectrum-ieee-program-schools-preuniversity-educators-on-tech-topics",
-      "title": "IEEE Program Schools Preuniversity Educators On Tech Topics",
-      "summary": "Now in their third year, the IEEE TryEngineering educator sessions continue to empower preuniversity teachers with specialized professional development programs on engineering topics and classroom-tested lessons. This year’s sessions have focused on educating teachers about artificial intelligence and semiconductor technology. Three sessions were held in the United States and one session was held in Egypt. In all, 54 educators learned about the engineering design process this year. They received an overview of TryEngineering resources including the Making of a Microchip and Train Your Tree lesson plans. Workshops are scheduled later this year",
-      "text": "Now in their third year, the IEEE TryEngineering educator sessions continue to empower preuniversity teachers with specialized professional development programs on engineering topics and classroom-tested lessons. This year’s sessions have focused on educating teachers about artificial intelligence and semiconductor technology. Three sessions were held in the United States and one session was held in Egypt. In all, 54 educators learned about the engineering design process this year. They received an overview of TryEngineering resources including the Making of a Microchip and Train Your Tree lesson plans. Workshops are scheduled later this year",
-      "link": "https://spectrum.ieee.org/ieee-preuniversity",
-      "date": "Thu, 05 Nov 2026 19:00:02 +0000",
-      "source": "IEEE Spectrum",
-      "category": "TECH",
-      "topic": "Semiconductors",
-      "kind_label": "RSS",
-      "tags": [
-        "AI",
-        "Semiconductors"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 44,
-      "confidence_score": 78,
-      "signal_score": 54
-    },
-    {
       "id": "mit-news-electric-vehicles-a-winning-formula-for-student-project-teams-at-mit",
       "title": "A winning formula for student project teams at MIT",
       "summary": "The teamwork, leadership, and communication skills developed in the Gordon Engineering Leadership (GEL) Program drive success of Edgerton Center project teams.",
@@ -4292,25 +5250,6 @@
       "momentum_score": 61,
       "confidence_score": 78,
       "signal_score": 58
-    },
-    {
-      "id": "google-news-sae-technical-papers-26autp02-automotive-engineering-february-2026-magazine-issue-sae-mobilus",
-      "title": "26AUTP02: Automotive Engineering: February 2026 - Magazine Issue - SAE Mobilus",
-      "summary": "26AUTP02: Automotive Engineering: February 2026 - Magazine Issue &nbsp;&nbsp; SAE Mobilus",
-      "text": "26AUTP02: Automotive Engineering: February 2026 - Magazine Issue &nbsp;&nbsp; SAE Mobilus",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGd0YWIxbE0zU3g5ZGVyeGxaZ0lGOFdjeS1jZEd4UFVENkg5aWVPS1FNTi1uY3kwdkRGaTJ6VkxaVmxWbTBUeFl4dll2UFhid1k5RWJISVJISHJNRVM1bFZQYkMxX2JzMkNjbDRHMWN4aFI3UGZrQU1qbnN4Y1BFcjBsejRxYU1vTFViWA?oc=5",
-      "date": "Thu, 05 Feb 2026 08:00:00 GMT",
-      "source": "Google News · SAE Technical Papers",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 41,
-      "confidence_score": 78,
-      "signal_score": 51
     },
     {
       "id": "google-news-bain-mobility-improving-the-customer-experience-in-three-areas-positively-impacts-loyalty-for-automotive-oems-bain-company",
@@ -4503,25 +5442,6 @@
       "momentum_score": 49,
       "confidence_score": 78,
       "signal_score": 53
-    },
-    {
-      "id": "ars-technica-review-visionquest-is-a-satisfying-end-to-wandavision-trilogy",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "text": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "date": "Sun, 29 Nov 2026 18:23:27 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
     },
     {
       "id": "google-news-sae-technical-papers-technical-papers-sae-mobilus",
@@ -4771,25 +5691,6 @@
       "signal_score": 54
     },
     {
-      "id": "ars-technica-2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price",
-      "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-      "summary": "Kindles are getting costlier faster than they're getting better.",
-      "text": "Kindles are getting costlier faster than they're getting better.",
-      "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "date": "Sat, 28 Nov 2026 12:00:20 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 81,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
       "id": "google-news-mckinsey-automotive-dynamics-in-the-global-electric-vehicle-market-mckinsey-company",
       "title": "DYNAMICS IN THE GLOBAL ELECTRIC VEHICLE MARKET - McKinsey & Company",
       "summary": "DYNAMICS IN THE GLOBAL ELECTRIC VEHICLE MARKET &nbsp;&nbsp; McKinsey & Company",
@@ -4864,900 +5765,6 @@
       "momentum_score": 82,
       "confidence_score": 78,
       "signal_score": 65
-    },
-    {
-      "id": "google-news-sae-technical-papers-business-reliability-growth-for-automotive-engineering-volume-iv-sae-mobilus",
-      "title": "Business Reliability Growth for Automotive Engineering, Volume IV - SAE Mobilus",
-      "summary": "Business Reliability Growth for Automotive Engineering, Volume IV &nbsp;&nbsp; SAE Mobilus",
-      "text": "Business Reliability Growth for Automotive Engineering, Volume IV &nbsp;&nbsp; SAE Mobilus",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAySnJxUHBRZXMwb3A0TlJmSDEwVUw5NkljdFVOUWV5ZUlGUUY5Wk1LR2ZlUjNkQ1drbndLYndqb2RUdWhRZ2hqSGF2QnNHMmF4Z01idTAxUGNrY2xzdEpkSXB6LXVqa21WcUd1MjZVbDM5X3F1?oc=5",
-      "date": "Sat, 21 Feb 2026 20:41:45 GMT",
-      "source": "Google News · SAE Technical Papers",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 42,
-      "confidence_score": 78,
-      "signal_score": 51
-    },
-    {
-      "id": "google-news-pwc-automotive-indonesia-electric-vehicle-consumer-survey-2023-pwc",
-      "title": "Indonesia Electric Vehicle Consumer Survey 2023 - PwC",
-      "summary": "Indonesia Electric Vehicle Consumer Survey 2023 &nbsp;&nbsp; PwC",
-      "text": "Indonesia Electric Vehicle Consumer Survey 2023 &nbsp;&nbsp; PwC",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX1NUa2NOUmdBSU82ekRsdTI5Wml2RG9ETE5PX21Mak94Si01ZGYtVU1VVzU2Z0JlY0R5OGFrSzdCd055SUFtYVVaZW1wVmVVLXZLMDVvSzlWNTBfb3p0ZnhFX2dQanNCZWR5SWNLeDlpYzhKNWN0aHlybWdlWFJjRWJKT3VmUlpNaGhYY240ejFBZTQwczZOZ0NLRm0wNEFpbE5r?oc=5",
-      "date": "Sat, 14 Oct 2023 07:26:45 GMT",
-      "source": "Google News · PwC Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 60,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
-      "id": "mit-news-engineering-arianna-doss-and-akorfa-dagadu-26-named-2027-rhodes-scholars",
-      "title": "Arianna Doss and Akorfa Dagadu ’26 named 2027 Rhodes Scholars",
-      "summary": "Doss and Dagadu will begin postgraduate studies at Oxford University next fall.",
-      "text": "Doss and Dagadu will begin postgraduate studies at Oxford University next fall.",
-      "link": "https://news.mit.edu/2026/arianna-doss-akorfa-dagadu-named-2027-rhodes-scholars-1114",
-      "date": "Sat, 14 Nov 2026 21:00:00 -0500",
-      "source": "MIT News · Engineering",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 77,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "google-news-pwc-automotive-seize-tomorrow-s-tech-to-reinvent-your-business-pwc",
-      "title": "Seize tomorrow’s tech to reinvent your business - PwC",
-      "summary": "Seize tomorrow’s tech to reinvent your business &nbsp;&nbsp; PwC",
-      "text": "Seize tomorrow’s tech to reinvent your business &nbsp;&nbsp; PwC",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10SlExYWlWRm5XYkc4VHUycndPdE9MNXdHTVNiVVFsUDEtbHctUTd1cHplMS1FQXdFUzZDQ2tKdlU4UVhI?oc=5",
-      "date": "Sat, 12 Sep 2015 12:30:23 GMT",
-      "source": "Google News · PwC Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 68,
-      "confidence_score": 78,
-      "signal_score": 60
-    },
-    {
-      "id": "google-news-mckinsey-automotive-the-global-electric-vehicle-market-is-amped-up-and-on-the-rise-mckinsey-company",
-      "title": "THE GLOBAL ELECTRIC-VEHICLE MARKET IS AMPED UP AND ON THE RISE - McKinsey & Company",
-      "summary": "THE GLOBAL ELECTRIC-VEHICLE MARKET IS AMPED UP AND ON THE RISE &nbsp;&nbsp; McKinsey & Company",
-      "text": "THE GLOBAL ELECTRIC-VEHICLE MARKET IS AMPED UP AND ON THE RISE &nbsp;&nbsp; McKinsey & Company",
-      "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTk1iUDhXUlhudW85QlFNSVR2SllQTXNWalVMel9KaUg2dGZiQV80cXZIOVBuUWtLLTczN3BvZFhFUC1PSzdIdzZOaXhQYjdKNGhlZ1JpOU9nMWlHOWxSOUgxVDRHOTNRRDk3S2Q3SWVxU05pN3E3b2xRaE5tUFdiZkRGVHVrTXdpRDc3Z1F3c3B4TnBjcDJ5SGpSaGlkVG4tbC1hVUJPVEs4cWMtRUpXYVJ3Y1Q3VzZGalpWWGxSbkt6LUtONWJ2TjVTMGNEdFlSTFJZUVdHR1VGSzI2U1NzTmItZURBVWtWR2x4eF9sRU80X3Nqa0s0WE9FVzFUZ3g2aVFHOHQ5UHpYQ0JqQndDcVVKYkJGWTBLeXRmbWxrMUk3dWs0Wm5fS3VTSHdrc3pXQng3d1lRUldaMTlLalNhdTdnQm9zMEtodUhvZFdiQTNsdXdCTk1GeUY0bkItWXdIdFIzWkltbw?oc=5",
-      "date": "Sat, 12 Apr 2025 06:57:37 GMT",
-      "source": "Google News · McKinsey Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 66,
-      "confidence_score": 78,
-      "signal_score": 59
-    },
-    {
-      "id": "google-news-mckinsey-automotive-reserve-a-seat-the-future-of-mobility-is-arriving-early-mckinsey-company",
-      "title": "Reserve a seat—the future of mobility is arriving early - McKinsey & Company",
-      "summary": "Reserve a seat—the future of mobility is arriving early &nbsp;&nbsp; McKinsey & Company",
-      "text": "Reserve a seat—the future of mobility is arriving early &nbsp;&nbsp; McKinsey & Company",
-      "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPaGF4Ul9ZeXNHWDI1MUFVSnhQdGtJbEtOVmxOcXhBQThYazY1Um1xQzVlaGtZdmtjXzFlMXpjb3RxM2ZDMFEwankyQzdNamVvRXd6RF9QRWJaSVBqemJqbHpmcngzWVU2Y1FEbjJHaHViZU51Y2VJUWRXcDJ3ZDhNR1lBcHNMemprak41YlhQRmxhaEQwaERUUjYtc3NSUEoyU05wai1kX2RFVUptVUNEbk9qQmNPTVlDZnVJQzZfVlBOWlZScExtTlVTMHRkOWZIVjJveVYxYlFac3hnT3VSZlBjNlV2ajFoUnlON1FRZVZmU1dfQUlGcGpUMnJFVmFzbzhDU0VXZF9Ob1ZVY2NRSFViMXZ2S0FfamdUM283LXNqMUk3X2p2MUs2dG83LU5vc2RtbGUtWTctd3IzYkpMZUtWWUs3X1NDVUk4ZUtB?oc=5",
-      "date": "Sat, 11 Mar 2023 19:35:16 GMT",
-      "source": "Google News · McKinsey Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 46,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
-      "id": "google-news-deloitte-automotive-electric-vehicle-excise-duty-eved-taxscape-deloitte",
-      "title": "Electric Vehicle Excise Duty eVED - TaxScape | Deloitte",
-      "summary": "Electric Vehicle Excise Duty eVED &nbsp;&nbsp; TaxScape | Deloitte",
-      "text": "Electric Vehicle Excise Duty eVED &nbsp;&nbsp; TaxScape | Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZDdPZjViSDh0X2txOW53SEFjLXBrNXAxRS1WQWJNSS0ybkVsZlVpWjlPNTI5SkFhbFBIMUVwTmpKOHlDMUxNUU1BSmRlQXVvTGtkRDY5d2t1ZFZ0WlhMS0k1S2kwWklZd2JfN3hla2U2WjdiUFF0X21nbkY1MENDMGdGelBwVV8wTWQ1N253dUtHZ09Pb2k0NTRvQnYwcFdTRXc?oc=5",
-      "date": "Sat, 06 Dec 2025 00:22:14 GMT",
-      "source": "Google News · Deloitte Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 70,
-      "confidence_score": 78,
-      "signal_score": 61
-    },
-    {
-      "id": "google-news-deloitte-automotive-2025-global-automotive-consumer-study-deloitte",
-      "title": "2025 Global Automotive Consumer Study - Deloitte",
-      "summary": "2025 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
-      "text": "2025 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3A5RWVPcXVhOGJ3YVJRZkZmMGtOMzJnMXFNWmdzc1pLRTVnaWwzUjZoQ3hZYUhlTW9kMXF6YWhUY0xsWWtWMlYxQWxqVmNma0hDWEUyekJVemJ0aDl3bkVLdU1aQzBSZTFqRTRYZE1WTFQwN0hGQ1VFanl4bmNoeFZPQy1aeHVpa2oteGpEcmtLdXRUTHNyejdFRzlLdFc0d3N0WVpn?oc=5",
-      "date": "Sat, 03 Jun 2023 04:47:13 GMT",
-      "source": "Google News · Deloitte Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 75,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "google-news-deloitte-automotive-the-middle-east-goes-electric-deloitte",
-      "title": "The Middle East goes electric! - Deloitte",
-      "summary": "The Middle East goes electric! &nbsp;&nbsp; Deloitte",
-      "text": "The Middle East goes electric! &nbsp;&nbsp; Deloitte",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU3VwNmNTam5EcXZwSHlaR1BNMmppT1Z3SWhFQWxsX2JZZnYxdzV3dmsyNjZtbFBaRWNlUHd1aHdSUnE3alZfRkNLYjZwTmx3ODFWQWI4Uno3QVZYcHVodXlCQUZ1c1NHRVJ4SGphSVhxTUtmSzlNWm5NUTN2N1Y3LWFDSC1GUy10azEyNXN5V2ppV3pnX3l3NmZPZ2VFTk0tSlVVemhMYTdwYTNCTHQxbTRZUWprY2QtYUJtSUhQSQ?oc=5",
-      "date": "Sat, 02 Dec 2023 08:00:00 GMT",
-      "source": "Google News · Deloitte Automotive",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 63,
-      "confidence_score": 78,
-      "signal_score": 58
-    },
-    {
-      "id": "google-news-sae-international-the-new-china-automotive-engineering-research-institute-co-ltd-full-scale-aero-acoustic-wind-tunnel-2025-01-8779-sae-int",
-      "title": "The New China Automotive Engineering Research Institute co., Ltd Full-Scale Aero-Acoustic Wind Tunnel 2025-01-8779 - SAE International",
-      "summary": "The New China Automotive Engineering Research Institute co., Ltd Full-Scale Aero-Acoustic Wind Tunnel 2025-01-8779 &nbsp;&nbsp; SAE International",
-      "text": "The New China Automotive Engineering Research Institute co., Ltd Full-Scale Aero-Acoustic Wind Tunnel 2025-01-8779 &nbsp;&nbsp; SAE International",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2tEVTUzOGE0bi1mbWlyMUhHN093ZlhpSktKcGtaLXpKVmYzTEEySWlCOUpLbTdLN1MxNDlmRFRjLVk3YjJBSzAxR1haeWVzbGdHTnZaRDctMXNSRE8tRHhFZjBrcjQ3emdKUUFxV3BKVGdqRmM0SFBoWmZaalBCWmh3NUp2c0tKRUZPdUppcUNUQXZWSlFqRGswS0tfaXBHTEw0U080Y0UwTjJPdnBkTEZtY1JONzRFdzNEdHhJbG43U1YwbG1WUmlIZkE2cTYx?oc=5",
-      "date": "Mon, 31 Mar 2025 07:00:00 GMT",
-      "source": "Google News · SAE International",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 62,
-      "confidence_score": 78,
-      "signal_score": 58
-    },
-    {
-      "id": "ars-technica-vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent",
-      "title": "VMware migration reduces Romanoff Renovations IT costs by 40 percent",
-      "summary": "\"We made our accounting folks extremely ecstatic.\"",
-      "text": "\"We made our accounting folks extremely ecstatic.\"",
-      "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
-      "date": "Mon, 30 Nov 2026 23:29:26 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 79,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
-      "id": "techcrunch-allstate-s-tech-outage-enters-second-week-as-some-systems-come-back-online",
-      "title": "Allstate’s tech outage enters second week as some systems come back online",
-      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "text": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
-      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
-      "date": "Mon, 30 Nov 2026 23:27:25 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 71,
-      "confidence_score": 78,
-      "signal_score": 61
-    },
-    {
-      "id": "techcrunch-nine-european-gadgets-worth-gifting-this-holiday-season",
-      "title": "Nine European gadgets worth gifting this holiday season",
-      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-      "text": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
-      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
-      "date": "Mon, 30 Nov 2026 22:40:40 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 60,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
-      "id": "wired-last-call-for-best-cyber-monday-meal-kit-deals-cookunity-green-chef-more",
-      "title": "Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, & More",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/cyber-monday-meal-kit-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 22:36:23 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 64,
-      "confidence_score": 78,
-      "signal_score": 59
-    },
-    {
-      "id": "ars-technica-february-s-steam-next-fest-is-canceled-as-valve-is-swamped-by-ai-slop",
-      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
-      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "text": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
-      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
-      "date": "Mon, 30 Nov 2026 22:19:21 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 72,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "google-news-software-defined-vehicles-beyond-the-cockpit-how-mediatek-dimensity-ax-and-google-aaos-sdv-reshape-software-defined-vehicles-mediatek",
-      "title": "Beyond the Cockpit: How MediaTek Dimensity AX and Google AAOS SDV Reshape Software-Defined Vehicles - MediaTek",
-      "summary": "Beyond the Cockpit: How MediaTek Dimensity AX and Google AAOS SDV Reshape Software-Defined Vehicles &nbsp;&nbsp; MediaTek",
-      "text": "Beyond the Cockpit: How MediaTek Dimensity AX and Google AAOS SDV Reshape Software-Defined Vehicles &nbsp;&nbsp; MediaTek",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOb0FDVUZpV1p4UWdTLTlKY05HZHQ3bE01U0dLb3lVZWhZZUZMMHp0ZzhiUFl6Tm1DTkRZX1FUaGh3TGRjRTFuUEFNcVZ3ZHVxemxYTVRyZmlGdmNvQl8zc2NVQ3NMdzA0MjVPTnpLbFZNZHpGWUUtempsMUJ5UlJIR1Rva0lSNlVJWVZZQjd0a0Y1REprd3cyY0VKNmVsaEpsbXFEdTB6OTYwYWZiLWxYdjBvdkhkN0dMTjZBNG4xSHhKOV9XWThCb0xESFNNbzBVYUFkdGdQVG9YOFE2Uk9nQUc3UjTSAeQBQVVfeXFMTm9BQ1VGaVdaeFFnUy05SmNOR2R0N2xNNVNHS295VWVoWWVGTDB6dGc4YlBZek5tQ05EWV9RVGhod0xkY0UxblBBTXFWd2R1cXpsWE1UcmZpRnZjb0JfM3NjVUNzTHcwNDI1T056S2xWTWR6RllFLXpqbDFCeVJSSEdUb2tJUjZVSVlWWUI3dGtGNURKa3d3MmNFSjZlbGhKbG1xRHUwejk2MGFmYi1sWHYwb3ZIZDdHTE42QTRuMUh4SjlfV1k4Qm9MREhTTW8wVWFBZHRnUFRvWDhRNlJPZ0FHN1I0?oc=5",
-      "date": "Mon, 30 Nov 2026 22:11:04 GMT",
-      "source": "Google News · Software-Defined Vehicles",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "SDV"
-      ],
-      "novelty_score": 49,
-      "momentum_score": 67,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "ars-technica-china-s-new-export-rules-may-block-us-access-to-robotics-hardware",
-      "title": "China’s new export rules may block US access to robotics hardware",
-      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "text": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
-      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-      "date": "Mon, 30 Nov 2026 22:07:30 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Robotics",
-      "kind_label": "RSS",
-      "tags": [
-        "Robotics"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 62,
-      "confidence_score": 78,
-      "signal_score": 58
-    },
-    {
-      "id": "wired-the-8-best-cyber-monday-deals-on-laptops-2026-last-call-for-up-to-800-off",
-      "title": "The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/cyber-monday-laptop-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 22:04:09 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 57,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "wired-your-last-chance-to-score-deals-on-kindles-echo-speakers-and-more-2026",
-      "title": "Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 21:38:56 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 62,
-      "confidence_score": 78,
-      "signal_score": 58
-    },
-    {
-      "id": "wired-up-to-30-off-alo-yoga-shop-before-the-cyber-monday-sale-ends-2026",
-      "title": "Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 21:27:32 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 73,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "ars-technica-apple-launches-its-first-red-products-in-three-years",
-      "title": "Apple launches its first (RED) products in three years",
-      "summary": "(RED) Apple products return for World AIDS day.",
-      "text": "(RED) Apple products return for World AIDS day.",
-      "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
-      "date": "Mon, 30 Nov 2026 21:27:12 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 48,
-      "confidence_score": 78,
-      "signal_score": 53
-    },
-    {
-      "id": "techcrunch-openai-echoes-anthropic-s-call-to-pace-ai-minus-the-details",
-      "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
-      "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "text": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no government role or enforcement.",
-      "link": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
-      "date": "Mon, 30 Nov 2026 21:17:40 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 53,
-      "confidence_score": 78,
-      "signal_score": 55
-    },
-    {
-      "id": "wired-11-best-standing-desks-our-picks-after-testing-25-models",
-      "title": "11 Best Standing Desks: Our Picks After Testing 25+ Models",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/gallery/best-standing-desks/",
-      "date": "Mon, 30 Nov 2026 21:15:50 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 44,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
-      "id": "wired-last-call-get-up-to-55-off-with-these-cyber-monday-mattress-deals-2026",
-      "title": "Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/cyber-monday-mattress-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 21:02:11 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 78,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
-      "id": "techcrunch-nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis",
-      "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
-      "summary": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "text": "The chipmaker's reported decision to make big changes to its board takes place in the wake of the scandal involving its CEO and Alice Huang, a woman accused of being a Chinese spy.",
-      "link": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
-      "date": "Mon, 30 Nov 2026 20:59:55 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Semiconductors",
-      "kind_label": "RSS",
-      "tags": [
-        "Semiconductors"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 45,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
-      "id": "ars-technica-amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents",
-      "title": "Amazon takes another shot at productivity software, this time with AI agents",
-      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "text": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
-      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
-      "date": "Mon, 30 Nov 2026 20:13:36 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 82,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "techcrunch-openai-s-latest-model-cracked-a-historical-mystery-that-s-a-warning-for-the-future",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "text": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "link": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "date": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 47,
-      "confidence_score": 78,
-      "signal_score": 53
-    },
-    {
-      "id": "wired-193-best-cyber-monday-deals-2026-to-shop-before-they-disappear",
-      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 19:51:31 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "ars-technica-the-best-black-friday-deals-ars-could-find-updated-for-cyber-monday",
-      "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
-      "summary": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-      "text": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
-      "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
-      "date": "Mon, 30 Nov 2026 19:45:37 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 77,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "ars-technica-trump-fcc-chair-shrugs-off-abc-s-court-win-vows-to-keep-punishing-tv-networks",
-      "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
-      "summary": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
-      "text": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
-      "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-      "date": "Mon, 30 Nov 2026 19:38:05 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 59,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
-      "id": "wired-last-chance-the-best-cyber-monday-macbook-deals-take-up-to-300-off-2026",
-      "title": "Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 19:30:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 78,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
-      "id": "techcrunch-automattic-s-troubles-continue-with-more-layoffs-sources-say",
-      "title": "Automattic’s troubles continue with more layoffs, sources say",
-      "summary": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "text": "Sources tell TechCrunch that Automattic let go of north of 30 employees in November, following an earlier round of cuts in October.",
-      "link": "https://techcrunch.com/2026/11/30/automattics-troubles-continue-with-more-layoffs-sources-say/",
-      "date": "Mon, 30 Nov 2026 19:14:57 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 80,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
-      "id": "wired-last-call-for-the-best-cyber-monday-toy-deals-2026-lego-games",
-      "title": "Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/best-cyber-monday-toy-deals-11-30-26/",
-      "date": "Mon, 30 Nov 2026 18:56:34 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 55,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "google-news-automotive-news-hemi-roars-back-in-a-big-way-as-stellantis-pushes-to-boost-output-and-plans-next-gen-v-8-automotive-news",
-      "title": "Hemi roars back in a big way, as Stellantis pushes to boost output and plans next-gen V-8 - Automotive News",
-      "summary": "Hemi roars back in a big way, as Stellantis pushes to boost output and plans next-gen V-8 &nbsp;&nbsp; Automotive News",
-      "text": "Hemi roars back in a big way, as Stellantis pushes to boost output and plans next-gen V-8 &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iR2lSU1RKY1ZQT0NhTjU4M2ctdEVKaFdlcFV2eV9meGo4RS1lOFB4U2k2YVRZUXI3b0FCamNraHdSMU8xMTV5Q0EtMHdYNHlUN3JpNzIwakh0bFJlRGhxakhUVUdNQmdTMy1RS0toMnBxcW8?oc=5",
-      "date": "Mon, 30 Nov 2026 18:41:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 59,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
-      "id": "wired-last-call-for-apple-cyber-monday-deals-2026-airpods-ipads-macbooks-and-more",
-      "title": "Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-30-2026/",
-      "date": "Mon, 30 Nov 2026 18:30:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 66,
-      "confidence_score": 78,
-      "signal_score": 59
-    },
-    {
-      "id": "ars-technica-nvidia-pressured-to-release-trump-transcript-before-congress-grills-jensen-huang",
-      "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
-      "summary": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-      "text": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
-      "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
-      "date": "Mon, 30 Nov 2026 18:28:09 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 83,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "mit-technology-review-ai-ai-has-helped-crack-the-no-1-problem-in-math-what-now",
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-      "text": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "date": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "source": "MIT Technology Review · AI",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 82,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "ars-technica-the-star-wars-starfighter-teaser-is-finally-here",
-      "title": "The Star Wars: Starfighter teaser is finally here",
-      "summary": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
-      "text": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
-      "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
-      "date": "Mon, 30 Nov 2026 18:18:28 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "wired-relax-anthropic-probably-didn-t-break-encryption-but-it-could-pose-a-post-quantum-threat",
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "date": "Mon, 30 Nov 2026 18:02:03 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 78,
-      "confidence_score": 78,
-      "signal_score": 64
-    },
-    {
-      "id": "ars-technica-google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts",
-      "title": "Google announces expansion of SMS verification to unlock suspended accounts",
-      "summary": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-      "text": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
-      "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
-      "date": "Mon, 30 Nov 2026 17:39:34 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 70,
-      "confidence_score": 78,
-      "signal_score": 61
-    },
-    {
-      "id": "techcrunch-uk-says-cyberattack-on-pensions-department-was-ai-enabled",
-      "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "text": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "link": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "date": "Mon, 30 Nov 2026 17:28:24 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 49,
-      "confidence_score": 78,
-      "signal_score": 53
-    },
-    {
-      "id": "ars-technica-anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
-      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
-      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "text": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
-      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-      "date": "Mon, 30 Nov 2026 17:22:08 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 46,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
-      "id": "techcrunch-new-ai-driven-chemistry-discovery-points-the-way-to-alien-science",
-      "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
-      "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "text": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.",
-      "link": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-      "date": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Materials",
-      "kind_label": "RSS",
-      "tags": [
-        "Materials"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 68,
-      "confidence_score": 78,
-      "signal_score": 60
-    },
-    {
-      "id": "techcrunch-google-backtracks-on-controversial-ai-training-policy",
-      "title": "Google backtracks on controversial AI training policy",
-      "summary": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "text": "The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.",
-      "link": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-      "date": "Mon, 30 Nov 2026 16:44:41 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 52,
-      "confidence_score": 78,
-      "signal_score": 54
-    },
-    {
-      "id": "wired-last-call-for-the-best-cyber-monday-sonos-deals-2026-up-to-34-off",
-      "title": "Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/best-cyber-monday-sonos-deals-11-30-26/",
-      "date": "Mon, 30 Nov 2026 16:41:11 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 83,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "mit-technology-review-ai-here-s-what-you-need-to-know-about-ai-s-potential-threat-to-encryption",
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
-      "text": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "date": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "source": "MIT Technology Review · AI",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 71,
-      "confidence_score": 78,
-      "signal_score": 61
-    },
-    {
-      "id": "ars-technica-f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes",
-      "title": "F1 in Qatar: You can tell this track was made for motorbikes",
-      "summary": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
-      "text": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
-      "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-      "date": "Mon, 30 Nov 2026 16:31:39 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 43,
-      "confidence_score": 78,
-      "signal_score": 51
     }
   ],
   "health": [
@@ -5894,12 +5901,12 @@
     {
       "name": "Google News · Vehicle Connectivity",
       "ok": true,
-      "count": 24
+      "count": 20
     },
     {
       "name": "Google News · Automotive Cybersecurity",
       "ok": true,
-      "count": 10
+      "count": 15
     },
     {
       "name": "Google News · Software-Defined Vehicles",
