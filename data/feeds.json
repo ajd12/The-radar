@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T05:27:57.373427+00:00",
+  "generated_at": "2026-12-18T12:51:48.707136+00:00",
   "items": [
     {
       "id": "google-news-sae-technical-papers-2025-01-7321-effective-aperture-determination-for-efficient-vehicle-mounted-antennas-measurement-via-spherical-wave-e",
@@ -60,6 +60,25 @@
       "momentum_score": 83,
       "confidence_score": 78,
       "signal_score": 68
+    },
+    {
+      "id": "google-news-mckinsey-automotive-electric-mobility-after-the-crisis-why-an-auto-slowdown-won-t-hurt-ev-demand-mckinsey-company",
+      "title": "Electric mobility after the crisis: Why an auto slowdown won’t hurt EV demand - McKinsey & Company",
+      "summary": "Electric mobility after the crisis: Why an auto slowdown won’t hurt EV demand &nbsp;&nbsp; McKinsey & Company",
+      "text": "Electric mobility after the crisis: Why an auto slowdown won’t hurt EV demand &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxNcUJWTkNHeUFfbmVZVGZIV0NwcXBLZ2Y0QUlxTXl4UXlYWWFFZTROQkR6blJzS3ExcF9vT1c2VFItbHhvXzlhUkVsN1VLaHNBdlBRc1JyTWFoYjMzQ2V3ZG1NcjRxcm5YcTI4LXh2eDVKVmxsMDdFNWtBRDNNeUtnb2g2cWw3Y3RPRUZ2Vmx6QmNwdmcxWXkwMFJoQW1fQ1N5d29jSGxWRG1LNm94bnpuVDZ0NXhwVmhiOEVUNDAyRUZEb2pJcjVGcUNFX1RIa1pldTZEa09fWS1VR19Wc0JfLVVaWk9rUUxLM3ZEOFZkOU9CUmFxVEVnc1VhMko0MTJ6b3Bkclh6OWdJSkNCbW5iYzJ6enFMUnBDTTRxeGI5M1d0WnA4ZjlFRTkzTjJ3Zzd2VWhpQWM1TEdYTWw5bmdPNkpOTlhTcmZvVkNMRi1QbXg0WFlwdlRTWFJWWWVyLWxpdWZ0QW4wWVNjV2Y3OTRQRVBod2JKNVRRTE5zZjJkdmwzcVJwd2REaGZoUQ?oc=5",
+      "date": "Wed, 30 Sep 2020 17:21:28 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 49,
+      "confidence_score": 78,
+      "signal_score": 53
     },
     {
       "id": "mit-news-electric-vehicles-burning-things-to-make-things",
@@ -583,6 +602,25 @@
       "signal_score": 65
     },
     {
+      "id": "google-news-mckinsey-automotive-the-future-of-mobility-in-india-s-passenger-vehicle-market-mckinsey-company",
+      "title": "The future of mobility in India’s passenger-vehicle market - McKinsey & Company",
+      "summary": "The future of mobility in India’s passenger-vehicle market &nbsp;&nbsp; McKinsey & Company",
+      "text": "The future of mobility in India’s passenger-vehicle market &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQmJnSlh2b1lBVUN1NmRFZmdqWnFkYy1MM19xS2Y4UlF3Uk40SUMxek9YY2ZyeUhIeE5lXzVyUWVpSEZvdTkwMEtFa01rSklkamdLREJJN2tSSXc5R1FRcUZLcXdDdXRsTE9tSTVCakZhR2h3OC1MdTBWTFpVSS13NjVYSmFYbHB0aU50aTNTV3I0SlB4bnB3SmJSQy1EeFlyQlVUcU1fVUNaanl1SGs1WjVKS0dJYjhtTXJxWmt1em9ZQ09LVkJwUEx3?oc=5",
+      "date": "Wed, 18 Jul 2018 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 47,
+      "confidence_score": 78,
+      "signal_score": 53
+    },
+    {
       "id": "mit-news-autonomous-vehicles-could-ai-tell-you-where-you-left-your-keys",
       "title": "Could AI tell you where you left your keys?",
       "summary": "A new spatial memory system for robots efficiently captures details about the objects they see while exploring their environment.",
@@ -640,25 +678,6 @@
       "momentum_score": 60,
       "confidence_score": 78,
       "signal_score": 57
-    },
-    {
-      "id": "wired-my-ai-agents-are-starting-to-anticipate-my-needs-and-i-m-scared",
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "date": "Wed, 16 Dec 2026 20:45:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 82,
-      "confidence_score": 78,
-      "signal_score": 65
     },
     {
       "id": "ars-technica-lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content",
@@ -813,12 +832,12 @@
       "signal_score": 50
     },
     {
-      "id": "google-news-automotive-news-gm-promotes-ceo-candidate-sterling-anderson-to-president-as-mark-reuss-becomes-vice-chair-automotive-news",
-      "title": "GM promotes CEO candidate Sterling Anderson to president as Mark Reuss becomes vice chair - Automotive News",
-      "summary": "GM promotes CEO candidate Sterling Anderson to president as Mark Reuss becomes vice chair &nbsp;&nbsp; Automotive News",
-      "text": "GM promotes CEO candidate Sterling Anderson to president as Mark Reuss becomes vice chair &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0FyOTVUTGtfZy1VOEZyU01maThXWUxHaWlmTkhyZXpOT25UMkdGTkNnbmk0dURBSGc1SE5idDFBUlNPVzJKZTZpUWRxUnpvSkV0S3ctZmdMRktUYVJvN0k3YWZRVXdldEFodlpRZGlvQlItR3BQQ1RjQWR3QVh1RHUzVjBXUHlfRFVlS2R1N0xkYU1JOHE4?oc=5",
-      "date": "Wed, 16 Dec 2026 15:28:00 GMT",
+      "id": "google-news-automotive-news-gmc-pushes-upscale-to-separate-redesigned-sierra-from-chevrolet-silverado-automotive-news",
+      "title": "GMC pushes upscale to separate redesigned Sierra from Chevrolet Silverado - Automotive News",
+      "summary": "GMC pushes upscale to separate redesigned Sierra from Chevrolet Silverado &nbsp;&nbsp; Automotive News",
+      "text": "GMC pushes upscale to separate redesigned Sierra from Chevrolet Silverado &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeU5WaHEwMkhpalpDOHNjdkVWMTFXdmZRcUM0dUVyZ1R2emVpUGF4LUZyU0R4UGJoSzU0d2x3cG1sNnozOHl1Q2V3bzA4S1E5eEtscXhhczU4UlRibVlOQ3h2ZHBhSFpfNHFKSHRXUXhVSmhlRlhya0VlaDgxcy02bUJUVmhCQQ?oc=5",
+      "date": "Wed, 16 Dec 2026 16:38:00 GMT",
       "source": "Google News · Automotive News",
       "category": "AUTOMOTIVE",
       "topic": "Automotive",
@@ -827,9 +846,9 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 58,
+      "momentum_score": 42,
       "confidence_score": 78,
-      "signal_score": 57
+      "signal_score": 51
     },
     {
       "id": "ars-technica-china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips",
@@ -906,25 +925,6 @@
       "momentum_score": 48,
       "confidence_score": 78,
       "signal_score": 53
-    },
-    {
-      "id": "wired-parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha",
-      "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
-      "date": "Wed, 16 Dec 2026 13:57:42 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 62,
-      "confidence_score": 78,
-      "signal_score": 58
     },
     {
       "id": "google-news-automotive-news-audi-s-4-billion-georgia-factory-wins-final-approval-from-vw-board-automotive-news",
@@ -1021,101 +1021,6 @@
       "momentum_score": 55,
       "confidence_score": 78,
       "signal_score": 56
-    },
-    {
-      "id": "wired-geneva-will-provide-cocaine-vapes-to-people-addicted-to-crack",
-      "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
-      "date": "Wed, 16 Dec 2026 12:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Healthcare",
-      "kind_label": "RSS",
-      "tags": [
-        "Biotech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 50,
-      "confidence_score": 78,
-      "signal_score": 54
-    },
-    {
-      "id": "wired-meta-s-big-data-center-push-is-off-to-a-rocky-start",
-      "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "date": "Wed, 16 Dec 2026 11:45:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 55,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "wired-i-put-the-best-digital-notebooks-to-the-test-here-are-my-favorites-2026",
-      "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
-      "date": "Wed, 16 Dec 2026 11:33:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
-      "id": "google-news-automotive-news-santa-s-got-a-brand-new-benz-in-mercedes-joint-140th-birthday-ad-with-coca-cola-automotive-news",
-      "title": "Santa’s got a brand-new Benz in Mercedes’ joint 140th birthday ad with Coca-Cola - Automotive News",
-      "summary": "Santa’s got a brand-new Benz in Mercedes’ joint 140th birthday ad with Coca-Cola &nbsp;&nbsp; Automotive News",
-      "text": "Santa’s got a brand-new Benz in Mercedes’ joint 140th birthday ad with Coca-Cola &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVnl1dVNXQVBMREppRmU0UzVHTzhmVk1vX0owQWxPNXlPV2QxaUhzUlhWMVlYZWdqOTdIRHBXS3RXM3dHS2pwcUN1ZmxLNUFWbVVVN0N4MzFmNmlwbmhxaGQ5YVBfbFNVQ1FEaGJ6OEhoLVZGZTlRRjJscnQ5RDVZQWxMZlFzYkhH?oc=5",
-      "date": "Wed, 16 Dec 2026 11:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 57,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "mit-technology-review-ai-introducing-ai-work",
-      "title": "Introducing AI @ Work",
-      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
-      "text": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
-      "date": "Wed, 16 Dec 2026 10:00:00 +0000",
-      "source": "MIT Technology Review · AI",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 52,
-      "confidence_score": 78,
-      "signal_score": 54
     },
     {
       "id": "google-news-software-defined-vehicles-tesla-s-assisted-driving-breakthrough-in-eu-opens-new-competitive-front-in-software-defined-vehicles-digitimes",
@@ -1331,6 +1236,26 @@
       "momentum_score": 77,
       "confidence_score": 78,
       "signal_score": 63
+    },
+    {
+      "id": "google-news-mckinsey-automotive-building-profitable-evs-ten-structural-design-moves-to-cut-material-costs-mckinsey-company",
+      "title": "Building profitable EVs: Ten structural design moves to cut material costs - McKinsey & Company",
+      "summary": "Building profitable EVs: Ten structural design moves to cut material costs &nbsp;&nbsp; McKinsey & Company",
+      "text": "Building profitable EVs: Ten structural design moves to cut material costs &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLTczV2hmVXhDQjlDLS1SVkoxSHVLZXdVZHN2cHpPRmVubjQtczFjdXc0OXlTS24tVDhGOEhXaHhsUC1RcndKUnBJbzdHektYSkphQzVVXy03T3ppdFo2WDZzVGFKSS04emxaOGtCYmVSaHhoZGlMOEJXVnFObEZPNjJScFpoUjY4T2xDdTZzSWdtalpzb1pLMUUwX2g5R1ZvYVNaMkQ4ODd5NHJwWWVVMHRRZ2YyT29acE9Bb0pmRU40T3VCMFVocl92MllfRzR1eU5PX0ZGeTl3dl9Tc05V?oc=5",
+      "date": "Wed, 09 Sep 2026 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Materials",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Materials"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 72,
+      "confidence_score": 78,
+      "signal_score": 64
     },
     {
       "id": "ieee-spectrum-how-to-future-proof-careers-in-the-age-of-ai",
@@ -1814,27 +1739,6 @@
       "signal_score": 56
     },
     {
-      "id": "google-news-software-defined-vehicles-accelerate-autonomous-and-sdv-development-with-ai-tech-briefs",
-      "title": "Accelerate Autonomous and SDV Development with AI - Tech Briefs",
-      "summary": "Accelerate Autonomous and SDV Development with AI &nbsp;&nbsp; Tech Briefs",
-      "text": "Accelerate Autonomous and SDV Development with AI &nbsp;&nbsp; Tech Briefs",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1JOFRpZ2ExTmNyeFNkN1ZFSWV3MklGNlpJR09fUWxGXzlxZmhuVkZlMmhpdFpSMlB3M1pkTmtxeV9RWG40RTNQZzJDYVZJd3E2OEZXN2FPdEQtWFlxekVSVGdURlFqLUlrRFhGNUJYVzJjLTlFWEhF?oc=5",
-      "date": "Wed, 02 Dec 2026 07:03:38 GMT",
-      "source": "Google News · Software-Defined Vehicles",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive",
-        "SDV",
-        "Control"
-      ],
-      "novelty_score": 56,
-      "momentum_score": 57,
-      "confidence_score": 78,
-      "signal_score": 62
-    },
-    {
       "id": "google-news-vehicle-connectivity-automotive-iot-on-trend-iot-now",
       "title": "Automotive IoT – On Trend - IoT Now",
       "summary": "Automotive IoT – On Trend &nbsp;&nbsp; IoT Now",
@@ -1852,6 +1756,25 @@
       "momentum_score": 56,
       "confidence_score": 78,
       "signal_score": 56
+    },
+    {
+      "id": "google-news-sae-technical-papers-780334-the-analytical-basis-of-automobile-coastdown-testing-technical-paper-sae-mobilus",
+      "title": "780334: The Analytical Basis of Automobile Coastdown Testing - Technical Paper - SAE Mobilus",
+      "summary": "780334: The Analytical Basis of Automobile Coastdown Testing - Technical Paper &nbsp;&nbsp; SAE Mobilus",
+      "text": "780334: The Analytical Basis of Automobile Coastdown Testing - Technical Paper &nbsp;&nbsp; SAE Mobilus",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPam1tQXcxWkg3SHZ5eTBQOTM0ZkJ0dGZDNThjWElaNXR0aEhHTWphcTYtX3A1eDlfalVsdm1iZ3doXzBtV2VCaDFOaGozemFndDBleUdUbU9qSmRGdWhaUmdrTVA2VXE1d0dHWFR4aG12cm1GbFUwNEJUdk51VXJ4RXhQOXRHVFNfa2UxdWE0VQ?oc=5",
+      "date": "Wed, 01 Feb 1978 08:00:00 GMT",
+      "source": "Google News · SAE Technical Papers",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 42,
+      "confidence_score": 78,
+      "signal_score": 51
     },
     {
       "id": "google-news-deloitte-automotive-2026-global-automotive-consumer-study-deloitte",
@@ -1930,6 +1853,25 @@
       "signal_score": 54
     },
     {
+      "id": "google-news-mckinsey-automotive-what-promise-does-v2x-hold-for-fleets-mckinsey-company",
+      "title": "What promise does V2X hold for fleets? - McKinsey & Company",
+      "summary": "What promise does V2X hold for fleets? &nbsp;&nbsp; McKinsey & Company",
+      "text": "What promise does V2X hold for fleets? &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdUdRUGVaWlRQcHJEQjRyWGdoa3JfMGVxLXhoZl9WZUI4YzJ1MEVJM0dnc0tpMkJBUGUwMVlNZlViOHNrOUlZdGxnQzlwWHVFbGMtdkw0R1pRMVVoVFpzbF9YTUQtRW5IYmNJWW8wNFphQ2djeDFjLUphZlltaDhOOUF3T3QtbUc1elF5R3RKTFFOMjM5b3ZjY1BnejQ1alUtTDMwdEprYjJNbnhabFVn?oc=5",
+      "date": "Tue, 29 Aug 2023 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 44,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
       "id": "google-news-sae-international-saej0378-automotive-engineering-1978-03-01-sae-international",
       "title": "SAEJ0378 : Automotive Engineering 1978-03-01 - SAE International",
       "summary": "SAEJ0378 : Automotive Engineering 1978-03-01 &nbsp;&nbsp; SAE International",
@@ -1985,6 +1927,44 @@
       "momentum_score": 63,
       "confidence_score": 78,
       "signal_score": 58
+    },
+    {
+      "id": "google-news-deloitte-automotive-2023-global-automotive-consumer-study-deloitte",
+      "title": "2023 Global Automotive Consumer Study - Deloitte",
+      "summary": "2023 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
+      "text": "2023 Global Automotive Consumer Study &nbsp;&nbsp; Deloitte",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNakhfczYxM1plTnRNbnlVemZ4aDFvejV3WlkzU0tOQ3hncGxXWnJSTWNNQk84Wk9taFVCYk4yblFSeXk1c2c0NVJRWURRMmQzd2l1QXdWTDI5OHlJNl8tUU1QVXdVRHI0VklpNmozTENnZHJqUC10cGlTZnNoQlRkRU4wZHI0ZzJ6VUU2SUI4MlQxRldrRVpYM3dIVXRmMDVQYWRfcnBR?oc=5",
+      "date": "Tue, 27 Feb 2024 16:20:52 GMT",
+      "source": "Google News · Deloitte Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 67,
+      "confidence_score": 78,
+      "signal_score": 60
+    },
+    {
+      "id": "google-news-vehicle-connectivity-5g-could-help-self-driving-cars-talk-to-each-other-but-new-c-v2x-tech-will-help-human-drivers-too-cnet",
+      "title": "5G could help self-driving cars talk to each other, but new C-V2X tech will help human drivers, too - CNET",
+      "summary": "5G could help self-driving cars talk to each other, but new C-V2X tech will help human drivers, too &nbsp;&nbsp; CNET",
+      "text": "5G could help self-driving cars talk to each other, but new C-V2X tech will help human drivers, too &nbsp;&nbsp; CNET",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ3dWVjBoWS1WWTRGaG5SeXp5UW5XZVI1N1hubFVEWjh5NzNUcVFJR0tjTHZDeFZLYlYtb2FvUW1seThrMmN5RDlCbVZMN2xZV2VIQnFEMDNvVUc4dFRrTVNkZUxLVXRJcU9idkQ3NTNxSmZjajM4UEF1RG9iVUI2Z1ZFeWo0T0ZaeF9hck1mWDljZw?oc=5",
+      "date": "Tue, 27 Aug 2019 07:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 54,
+      "confidence_score": 78,
+      "signal_score": 55
     },
     {
       "id": "google-news-bain-mobility-a-survival-guide-for-europe-s-car-dealers-bain-company",
@@ -2452,25 +2432,6 @@
       "signal_score": 52
     },
     {
-      "id": "ars-technica-texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge",
-      "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
-      "summary": "Cases of the parasitic flies have tripled since the start of November.",
-      "text": "Cases of the parasitic flies have tripled since the start of November.",
-      "link": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
-      "date": "Tue, 15 Dec 2026 19:44:38 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 59,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
       "id": "google-news-automotive-news-european-parliament-votes-to-weaken-2035-co2-emissions-target-for-cars-vans-automotive-news",
       "title": "European Parliament votes to weaken 2035 CO2 emissions target for cars, vans - Automotive News",
       "summary": "European Parliament votes to weaken 2035 CO2 emissions target for cars, vans &nbsp;&nbsp; Automotive News",
@@ -2488,44 +2449,6 @@
       "momentum_score": 64,
       "confidence_score": 78,
       "signal_score": 59
-    },
-    {
-      "id": "google-news-automotive-news-stellantis-to-halt-jeep-compass-production-in-italy-for-nearly-two-months-automotive-news",
-      "title": "Stellantis to halt Jeep Compass production in Italy for nearly two months - Automotive News",
-      "summary": "Stellantis to halt Jeep Compass production in Italy for nearly two months &nbsp;&nbsp; Automotive News",
-      "text": "Stellantis to halt Jeep Compass production in Italy for nearly two months &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HNFF1YTZKdGUwMENVT3JvWnBXUlhfeThnWHctSUxKZTFCbEI4YnJpend4MWJTUk1wSmhHOHdYX2RvaTZDb3Q4OFBTdXlDNXV1VXlBZ3U5Y21vLUFEcDZZS3o4QjJsMkNuLUFXd1FHOEJSNy0zQUhHR3M5dll2Zw?oc=5",
-      "date": "Tue, 15 Dec 2026 14:27:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 56,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
-      "id": "mit-technology-review-ai-the-download-teaching-robots-to-move-and-the-ai-clone-economy",
-      "title": "The Download: Teaching robots to move and the AI clone economy",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
-      "text": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
-      "date": "Tue, 15 Dec 2026 13:10:00 +0000",
-      "source": "MIT Technology Review · AI",
-      "category": "TECH",
-      "topic": "Robotics",
-      "kind_label": "RSS",
-      "tags": [
-        "Robotics"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 60,
-      "confidence_score": 78,
-      "signal_score": 57
     },
     {
       "id": "mit-news-engineering-using-computational-materials-science-to-engineer-higher-burnup-fuels",
@@ -2643,6 +2566,25 @@
       "momentum_score": 64,
       "confidence_score": 78,
       "signal_score": 59
+    },
+    {
+      "id": "google-news-mckinsey-automotive-how-consumers-are-reshaping-the-future-of-mobility-mckinsey-company",
+      "title": "How consumers are reshaping the future of mobility - McKinsey & Company",
+      "summary": "How consumers are reshaping the future of mobility &nbsp;&nbsp; McKinsey & Company",
+      "text": "How consumers are reshaping the future of mobility &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObUlqZmo0aDZvWktVQ1c1SFJPd2RQcTVFbzJWVnMySzU0dERPbERia2FNbFdNZ0FDaXJBOTRpNGVSejlheVVCd2RKOTh1eTBGbFRVYUt1anh1N2xaU1NvZ0w0M3hNSUQxZWVhbUlKYllrb2I3OW5sT3ZjZ29QalV6d0hLMTJ6YU5Wb09EdU1jVVFoV0h0YkkxV0pWMmQ5TkN5eFlNUDY3YVpKamdCMnRWVExIaXNlZERCclZDRTQ0WmlXR0xVSWxERGRVd2JuQQ?oc=5",
+      "date": "Tue, 14 Jul 2026 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 70,
+      "confidence_score": 78,
+      "signal_score": 61
     },
     {
       "id": "google-news-bcg-automotive-how-governments-can-solve-the-ev-charging-dilemma-boston-consulting-group",
@@ -2778,25 +2720,6 @@
       "signal_score": 53
     },
     {
-      "id": "google-news-vehicle-connectivity-automotive-enters-a-new-era-of-connectivity-ai-and-software-at-mwc-2026-il-sole-24-ore",
-      "title": "Automotive enters a new era of connectivity, AI and software at MWC 2026 - Il Sole 24 ORE",
-      "summary": "Automotive enters a new era of connectivity, AI and software at MWC 2026 &nbsp;&nbsp; Il Sole 24 ORE",
-      "text": "Automotive enters a new era of connectivity, AI and software at MWC 2026 &nbsp;&nbsp; Il Sole 24 ORE",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdFlwUm9LODB2NFZMeXZyTWUyZ1FjWTQySTFfMUNHYXdyekZmSUM5YzFDSkUwTWhvemU4cWNBWU9LTm1pTS1zZ1lrdjN3a2NfUml3ck0yODZ5N3MxS1R3cWY1Wk9DZ21tWDhzVmZrZExDQ0JpUmM5LU53ZlR5dGFnZERKQ2twLVlrajZwTlc2cXJ5VWJfZXhpaEFEQmNVMmF6NU85S1pNSm55NlNv?oc=5",
-      "date": "Tue, 10 Mar 2026 07:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 45,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
       "id": "google-news-automotive-cybersecurity-quantitative-analysis-of-vulnerabilities-in-cloud-native-ota-pipelines-for-software-defined-vehicles-automotive-i",
       "title": "Quantitative Analysis of Vulnerabilities in Cloud-Native OTA Pipelines for Software-Defined Vehicles | Automotive IQ - Automotive IQ",
       "summary": "Quantitative Analysis of Vulnerabilities in Cloud-Native OTA Pipelines for Software-Defined Vehicles | Automotive IQ &nbsp;&nbsp; Automotive IQ",
@@ -2815,6 +2738,25 @@
       "momentum_score": 70,
       "confidence_score": 78,
       "signal_score": 64
+    },
+    {
+      "id": "google-news-mckinsey-automotive-exploring-consumer-sentiment-on-electric-vehicle-charging-mckinsey-company",
+      "title": "Exploring consumer sentiment on electric-vehicle charging - McKinsey & Company",
+      "summary": "Exploring consumer sentiment on electric-vehicle charging &nbsp;&nbsp; McKinsey & Company",
+      "text": "Exploring consumer sentiment on electric-vehicle charging &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS0pyZ0kyU1ZJQ2ltV053dDlSMmlQNWJVLWozdUYxSkZ2bFlZZERwTzQyY3JnSnhpbFRpRHlYTy15bTM0NmpYUE1aRjVVRWtYaExwemVUZU1ISl9rZXdodFRKaHlvVzROZDZSWU5LVmxYX2RlYlVqUmlnem9zQkhra0RGY1FKR0RRRnNDaFI5MGZlN0x1SkxXeHNFRFFJQ1FacThHbHcwRlRGbGpnT2g2NTNYYmxtVGlUelVYS01yLTRqR1VSM1NWMGZYd3hlZ1lZbHlkV3hUOA?oc=5",
+      "date": "Tue, 09 Jan 2024 08:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 81,
+      "confidence_score": 78,
+      "signal_score": 65
     },
     {
       "id": "google-news-bain-mobility-electric-vehicles-the-profit-puzzle-for-us-manufacturers-bain-company",
@@ -2891,6 +2833,25 @@
       "momentum_score": 78,
       "confidence_score": 78,
       "signal_score": 64
+    },
+    {
+      "id": "google-news-mckinsey-automotive-why-the-automotive-future-is-electric-mckinsey-company",
+      "title": "Why the automotive future is electric - McKinsey & Company",
+      "summary": "Why the automotive future is electric &nbsp;&nbsp; McKinsey & Company",
+      "text": "Why the automotive future is electric &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkh1Vzl3UERxSXRBbHZrWi1wNVpFOTN3TldFam9sdExVbW1aSUJIbl9lUHVYWlFZaDY5QWR5TmZkbVkzUWRXLVBvNHpKZUltTmlUSHRhSHRCWDE3YWJoWGxLeHNwdEJtNjRuaU9jSHFidEIxVkxWM05WazY3YjlTLVc5SXMyblZyTVVnYVNNX1FweGI1LXFhdVZNN1M2ZlhvMDhjTVFVQkg5WEYzZno0?oc=5",
+      "date": "Tue, 07 Sep 2021 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 41,
+      "confidence_score": 78,
+      "signal_score": 51
     },
     {
       "id": "google-news-sae-technical-papers-a-detailed-reaction-kinetics-based-calculation-tool-for-internal-combustion-engine-related-ignition-processes-sae-mob",
@@ -3317,6 +3278,25 @@
       "signal_score": 56
     },
     {
+      "id": "google-news-mckinsey-automotive-capturing-growth-in-asia-s-emerging-ev-ecosystem-mckinsey-company",
+      "title": "Capturing growth in Asia’s emerging EV ecosystem - McKinsey & Company",
+      "summary": "Capturing growth in Asia’s emerging EV ecosystem &nbsp;&nbsp; McKinsey & Company",
+      "text": "Capturing growth in Asia’s emerging EV ecosystem &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcVZYWXM4b1J1U3R2T3FtTW02LWFUenItaWQ3ZzRCc1dSWXVfeXlvMk1Bc0pOTTVRV09Rakt0VUNkWXM2Y2l2RWk2YWtLQk1QUnhETUF3dVAyRldUeTg1R0g0UzkxR1pmZDlqVHJvck03bFl3YVctNjVQdTl3Q1RzemEtY3loREw5d1VMQ3dzaFpqZ2tZTDRDUERtcDNib01TTXpIaklhLWk?oc=5",
+      "date": "Thu, 30 Jun 2022 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 62,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
       "id": "mit-news-autonomous-vehicles-daniela-rus-receives-bavarian-minister-president-s-high-tech-prize",
       "title": "Daniela Rus receives Bavarian Minister-President's High-Tech Prize",
       "summary": "Director of CSAIL and MIT professor honored for her contributions to robotics, artificial intelligence, and autonomous systems.",
@@ -3512,6 +3492,25 @@
       "signal_score": 56
     },
     {
+      "id": "google-news-mckinsey-automotive-a-turning-point-for-us-auto-dealers-the-unstoppable-electric-car-mckinsey-company",
+      "title": "A turning point for US auto dealers: The unstoppable electric car - McKinsey & Company",
+      "summary": "A turning point for US auto dealers: The unstoppable electric car &nbsp;&nbsp; McKinsey & Company",
+      "text": "A turning point for US auto dealers: The unstoppable electric car &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTFVtUVplTUFoRHRnQ243eGkxSkJCMEFjbmwybWxIaGljYWJWYktpZzlmOWpIVTcwdFZwZEV2OGlHbzNQdXllbHBRUThLRjBJRHJBOWZ4OFRBbW5OaDV3cElQRU04SWRETlBmUXlaeGE5b0JtYWplRk1vWThUNWpzSGtZb0EzbldGZWJaRDNfV084ZllLWlRZZ2ZFV3RVQ2ZDaE9LSHBRcHduaWlSLXcyVE9oVmZGTEJna2d2eEpITmxTOHBYUzZQMFJ2ZGFQaTlsamg4?oc=5",
+      "date": "Thu, 23 Sep 2021 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 45,
+      "confidence_score": 78,
+      "signal_score": 52
+    },
+    {
       "id": "google-news-automotive-cybersecurity-iso-sae-21434-shaping-automotive-cybersecurity-to-secure-the-road-ahead-applied-intuition",
       "title": "ISO/SAE 21434: Shaping Automotive Cybersecurity to Secure the Road Ahead - Applied Intuition",
       "summary": "ISO/SAE 21434: Shaping Automotive Cybersecurity to Secure the Road Ahead &nbsp;&nbsp; Applied Intuition",
@@ -3664,6 +3663,25 @@
       "momentum_score": 79,
       "confidence_score": 78,
       "signal_score": 64
+    },
+    {
+      "id": "google-news-mckinsey-automotive-the-future-of-mobility-is-at-our-doorstep-mckinsey-company",
+      "title": "The future of mobility is at our doorstep - McKinsey & Company",
+      "summary": "The future of mobility is at our doorstep &nbsp;&nbsp; McKinsey & Company",
+      "text": "The future of mobility is at our doorstep &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWjNiblNKY1lUTnFhVlVaTlExTTlyNkNwemhfNGhOcUJiWnZYRDN3cTFOblhEc0VwWHJ2N203Z3c0cUVuM01xaUhDV3R4ODg0T0dGaGRHbnl0SmZyX0M2cHk1TDZXZ3dUYkhmRGFvR0hFYzVCS2ZVZjhNblktbUIyYVplVmQtNkhwWGdLWk44LUhCbE1hb09uYndET2lQZzdEalpzNGZFZVZxckdrZElLaHdKckY?oc=5",
+      "date": "Thu, 19 Dec 2019 08:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 61,
+      "confidence_score": 78,
+      "signal_score": 58
     },
     {
       "id": "google-news-university-automotive-research-university-of-michigan-auto-lab-gets-26m-makeover-for-ev-push-crain-s-detroit-business",
@@ -4198,6 +4216,26 @@
       "signal_score": 58
     },
     {
+      "id": "google-news-automotive-news-robotics-giant-kuka-eyes-major-expansion-700-jobs-near-detroit-automotive-news",
+      "title": "Robotics giant Kuka eyes major expansion, 700 jobs near Detroit - Automotive News",
+      "summary": "Robotics giant Kuka eyes major expansion, 700 jobs near Detroit &nbsp;&nbsp; Automotive News",
+      "text": "Robotics giant Kuka eyes major expansion, 700 jobs near Detroit &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWjY1enAtODBHbXJva09VcEhneHZmVWtvMmhobjN6a0huV1czNFcyUUR2bzNRTEtIRWxfSVJXb09jYWR6SzRWdnZtTTVnZUdvOGJWdnE0OWNUc29jZ0wwNzl4VGkyR2ZFa2gzVDg0cnI1Qlhk?oc=5",
+      "date": "Thu, 17 Dec 2026 17:46:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Robotics",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Robotics"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 64,
+      "confidence_score": 78,
+      "signal_score": 62
+    },
+    {
       "id": "techcrunch-nvidia-s-board-told-to-testify-publicly-about-chip-smuggling-next-year",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
@@ -4294,7 +4332,7 @@
     },
     {
       "id": "techcrunch-pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation",
-      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "text": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
       "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
@@ -4307,9 +4345,9 @@
         "Tech"
       ],
       "novelty_score": 42,
-      "momentum_score": 81,
+      "momentum_score": 40,
       "confidence_score": 78,
-      "signal_score": 65
+      "signal_score": 50
     },
     {
       "id": "wired-anthropic-wants-to-solve-biology-it-needs-scientists-help",
@@ -4826,23 +4864,24 @@
       "signal_score": 65
     },
     {
-      "id": "wired-these-couples-therapists-think-ai-can-help-solve-your-relationship-crisis",
-      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
-      "date": "Thu, 17 Dec 2026 10:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
+      "id": "google-news-automotive-news-france-urges-eu-to-reject-first-generation-biofuels-in-2035-car-co2-rules-automotive-news",
+      "title": "France urges EU to reject first-generation biofuels in 2035 car CO2 rules - Automotive News",
+      "summary": "France urges EU to reject first-generation biofuels in 2035 car CO2 rules &nbsp;&nbsp; Automotive News",
+      "text": "France urges EU to reject first-generation biofuels in 2035 car CO2 rules &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLTlNNkxHczZqWWw5OUJuXy1SanU3czdmY0FjSjJobE1SWW91bDV5US1KS24xbzd1T0x4M2tiVXdycE5hQzVCdFZhbjlFT3k2RE9HS2k2a0pBeXctOHJNNF9tajVNSWJndHJFMmttbm9ja2JCUDAyTDl1bjhaYjBOOFdXYVdpQ0duY0VyWWtRMFVpREJJTzNNN3VQRktfU3lkc2xuXzJuaw?oc=5",
+      "date": "Thu, 17 Dec 2026 09:56:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Healthcare",
       "kind_label": "RSS",
       "tags": [
-        "Tech"
+        "Automotive",
+        "Biotech"
       ],
-      "novelty_score": 42,
-      "momentum_score": 83,
+      "novelty_score": 49,
+      "momentum_score": 41,
       "confidence_score": 78,
-      "signal_score": 65
+      "signal_score": 53
     },
     {
       "id": "mit-technology-review-ai-these-10-charts-show-what-changed-in-ai-in-2026",
@@ -4881,82 +4920,6 @@
       "momentum_score": 64,
       "confidence_score": 78,
       "signal_score": 59
-    },
-    {
-      "id": "wired-home-depot-promo-codes-30-off-in-december-2026",
-      "title": "Home Depot Promo Codes: 30% Off in December 2026",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/home-depot-promo-code/",
-      "date": "Thu, 17 Dec 2026 06:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 82,
-      "confidence_score": 78,
-      "signal_score": 65
-    },
-    {
-      "id": "wired-pura-promo-codes-20-off-december-2026",
-      "title": "Pura Promo Codes: $20 Off December 2026",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/pura-promo-code/",
-      "date": "Thu, 17 Dec 2026 06:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 41,
-      "confidence_score": 78,
-      "signal_score": 51
-    },
-    {
-      "id": "wired-dermstore-coupons-25-off-for-december-2026",
-      "title": "Dermstore Coupons: 25% Off for December 2026",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/dermstore-promo-code/",
-      "date": "Thu, 17 Dec 2026 06:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 70,
-      "confidence_score": 78,
-      "signal_score": 61
-    },
-    {
-      "id": "wired-abt-promo-codes-discounts-for-december-2026",
-      "title": "ABT Promo Codes & Discounts for December 2026",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/abt-promo-code/",
-      "date": "Thu, 17 Dec 2026 06:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 61,
-      "confidence_score": 78,
-      "signal_score": 58
     },
     {
       "id": "google-news-automotive-news-senate-passes-chinese-vehicle-ban-sends-it-back-to-the-house-automotive-news",
@@ -5035,12 +4998,12 @@
       "signal_score": 59
     },
     {
-      "id": "google-news-bcg-automotive-as-auto-software-revs-up-suppliers-need-to-switch-gears-boston-consulting-group",
-      "title": "As Auto Software Revs Up, Suppliers Need to Switch Gears - Boston Consulting Group",
-      "summary": "As Auto Software Revs Up, Suppliers Need to Switch Gears &nbsp;&nbsp; Boston Consulting Group",
-      "text": "As Auto Software Revs Up, Suppliers Need to Switch Gears &nbsp;&nbsp; Boston Consulting Group",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQVp2UW1IRW13UGtSLXV3QlNEWVJxQ0RGMUpRc3UxT19xQXJvdk1Id3F4QVJVUW1HVDJ4RHpWSzNveGc1cDdqaVU4RWRMbHprV1hqdVJKLU5uMGNNZ1BUNUVkZll3bDQyRkVPNDNqN0tSZ2VGRXZnZXRmcng3TGtsdnZ0YkdjZWZ4b1E?oc=5",
-      "date": "Thu, 14 Nov 2024 08:00:00 GMT",
+      "id": "google-news-bcg-automotive-a-tale-of-two-tomorrows-in-ev-sales-boston-consulting-group",
+      "title": "A Tale of Two Tomorrows in EV Sales - Boston Consulting Group",
+      "summary": "A Tale of Two Tomorrows in EV Sales &nbsp;&nbsp; Boston Consulting Group",
+      "text": "A Tale of Two Tomorrows in EV Sales &nbsp;&nbsp; Boston Consulting Group",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZUVVWGtPcmVmdEhqZFZhOVhrLWpXdVRPVm4xLTlHQmRDOUREdDVLOVBoZjh0dUhPM2p2RkgzVWNITzNTcEpCVWEyNkE2SHhKVUxXb3hEczVINmI5UDdZanIybXY5RHV0MnV5WENiOUZELXRQeGEyblh6cVR1X21Ea25Faw?oc=5",
+      "date": "Thu, 14 Sep 2023 07:00:00 GMT",
       "source": "Google News · BCG Automotive",
       "category": "AUTOMOTIVE",
       "topic": "Automotive",
@@ -5049,7 +5012,7 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 77,
+      "momentum_score": 76,
       "confidence_score": 78,
       "signal_score": 63
     },
@@ -5477,25 +5440,6 @@
       "signal_score": 54
     },
     {
-      "id": "google-news-university-automotive-research-ucf-engineering-students-pedal-to-victory-with-award-winning-human-powered-vehicle-design-university-of-cen",
-      "title": "UCF Engineering Students Pedal to Victory with Award-Winning Human-Powered Vehicle Design - University of Central Florida",
-      "summary": "UCF Engineering Students Pedal to Victory with Award-Winning Human-Powered Vehicle Design &nbsp;&nbsp; University of Central Florida",
-      "text": "UCF Engineering Students Pedal to Victory with Award-Winning Human-Powered Vehicle Design &nbsp;&nbsp; University of Central Florida",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0wtWHdYS25TM3J5bGdTaHFramh4SjdCaXk4c0FJQTlhMGxWNEhnTkdRS2EzNGV5MURDanNkTXlzQ0NfNjFXbWk3M0oxTlFheFhmNHhHem5LR2tWVVE4enV0WnQyVkJFN08ydUI5aEVxWHoxb2NxblJSbU9fcGkzdG9MSGhUQi1QSEg2VG10bW9NTzF6ekxDYk1DV2xma1FPSEhhX3NpS1hhSHRmdnJOTlp6d0lfQQ?oc=5",
-      "date": "Thu, 07 May 2026 07:00:00 GMT",
-      "source": "Google News · University Automotive Research",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 41,
-      "confidence_score": 78,
-      "signal_score": 51
-    },
-    {
       "id": "mit-news-autonomous-vehicles-photonics-advance-could-enable-compact-high-performance-lidar-sensors",
       "title": "Photonics advance could enable compact, high-performance lidar sensors",
       "summary": "With a novel design, MIT researchers overcame a stubborn problem that has limited the effectiveness of chip-based systems for lidar.",
@@ -5764,6 +5708,63 @@
       "momentum_score": 56,
       "confidence_score": 78,
       "signal_score": 56
+    },
+    {
+      "id": "mit-news-electric-vehicles-want-to-design-the-car-of-the-future-here-are-8-000-designs-to-get-you-started",
+      "title": "Want to design the car of the future? Here are 8,000 designs to get you started.",
+      "summary": "MIT engineers developed the largest open-source dataset of car designs, including their aerodynamics, that could speed design of eco-friendly cars and electric vehicles.",
+      "text": "MIT engineers developed the largest open-source dataset of car designs, including their aerodynamics, that could speed design of eco-friendly cars and electric vehicles.",
+      "link": "https://news.mit.edu/2024/design-future-car-with-8000-design-options-1205",
+      "date": "Thu, 05 Dec 2024 00:00:00 -0500",
+      "source": "MIT News · Electric Vehicles",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 61,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "google-news-bcg-automotive-the-case-for-a-circular-economy-in-electric-vehicle-batteries-boston-consulting-group",
+      "title": "The Case for a Circular Economy in Electric Vehicle Batteries - Boston Consulting Group",
+      "summary": "The Case for a Circular Economy in Electric Vehicle Batteries &nbsp;&nbsp; Boston Consulting Group",
+      "text": "The Case for a Circular Economy in Electric Vehicle Batteries &nbsp;&nbsp; Boston Consulting Group",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTmowUEoyeUZ2RW9Hcm1WNUFhSkR4NW5TUUZSclk1Sld0OEVoSGJ1cDM4UDdvcDgzeC1pdC1MTHpXb3l4UmdkbDZsX1hsdTJOZDUybTJZRXRvem94aFAwR3JPUzRxb3RaZXhnekkzSXJJRHBwSXUtRXFHR3dpcVlqczVnODFlRXZ0ZDY0VmJJamZfSmI1SkVyZmwxUHZLVXV5SllWR1NtSG5BbmJRZ3hWX0MteUZCOGlRaE9OU1dscUlnZXdiUTJtekN2QzhPX3Yyd2wwM3pzQQ?oc=5",
+      "date": "Thu, 03 Sep 2020 07:00:00 GMT",
+      "source": "Google News · BCG Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 77,
+      "confidence_score": 78,
+      "signal_score": 63
+    },
+    {
+      "id": "google-news-mckinsey-automotive-europe-s-economic-potential-in-the-shift-to-electric-vehicles-mckinsey-company",
+      "title": "Europe’s economic potential in the shift to electric vehicles - McKinsey & Company",
+      "summary": "Europe’s economic potential in the shift to electric vehicles &nbsp;&nbsp; McKinsey & Company",
+      "text": "Europe’s economic potential in the shift to electric vehicles &nbsp;&nbsp; McKinsey & Company",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWJRVVYzNE9ITTJuNmt1QVp1TnNFaXdaRVdOdjVOaHZweFJaMVFrY3U5Z1diR1dzZUxUZnNsRmI1Z1M5bG9iRXA2VnJYUExSODNwM2NteUhHZDJZeGVYcFBDN1ZhNzRKZHpDWkJCTkRIdGt5aHhaN1pwQlp5cUdPclBIblR2SEoyQ3AweEZJdDY3T09mZTZFeU1SY3FDYXFnRkJGLWEtbVpYaTVWcjJDZm5Na09PU0Y4Y19UZ2FyeHdOazR0bkNKYkF1Yk9WUQ?oc=5",
+      "date": "Thu, 03 Oct 2024 07:00:00 GMT",
+      "source": "Google News · McKinsey Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 54,
+      "confidence_score": 78,
+      "signal_score": 55
     }
   ],
   "health": [
@@ -5956,9 +5957,8 @@
     },
     {
       "name": "Google News · McKinsey Automotive",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 24
     },
     {
       "name": "Google News · BCG Automotive",
