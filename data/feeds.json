@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-25T06:07:32.038098+00:00",
+  "generated_at": "2026-12-25T13:53:13.086655+00:00",
   "items": [
     {
       "id": "google-news-sae-technical-papers-2025-01-7321-effective-aperture-determination-for-efficient-vehicle-mounted-antennas-measurement-via-spherical-wave-e",
@@ -425,6 +425,25 @@
       "momentum_score": 45,
       "confidence_score": 78,
       "signal_score": 52
+    },
+    {
+      "id": "google-news-automotive-news-daily-5-report-for-dec-23-the-biggest-retail-stories-of-2026-will-continue-in-2027-automotive-news",
+      "title": "Daily 5 report for Dec. 23: The biggest retail stories of 2026 will continue in 2027 - Automotive News",
+      "summary": "Daily 5 report for Dec. 23: The biggest retail stories of 2026 will continue in 2027 &nbsp;&nbsp; Automotive News",
+      "text": "Daily 5 report for Dec. 23: The biggest retail stories of 2026 will continue in 2027 &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd1pBS01YMWtXRTRKSmV3RkpVMUN6SFdvMWFqQTBnZ2JoWWUtd3R6OWRIQjVWNGZDZ2ZwbTZWM0h1Vzl3bDYzc3puV1pscGtqQzFYdTNrYTE3Z1JUUE1rVFJnV2h6TzdsWGpfdk1HWmlxRl9kaDYtZGlndXV0VzN1T3IwZjdMMHBRUHFR?oc=5",
+      "date": "Wed, 23 Dec 2026 18:00:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 55,
+      "confidence_score": 78,
+      "signal_score": 56
     },
     {
       "id": "ars-technica-hundreds-of-papers-include-randomly-generated-data",
@@ -962,11 +981,11 @@
       "signal_score": 53
     },
     {
-      "id": "google-news-automotive-news-ford-dealer-brett-rodman-arrested-on-charges-he-paid-bribes-to-get-school-bus-repair-work-automotive-news",
-      "title": "Ford dealer Brett Rodman arrested on charges he paid bribes to get school bus repair work - Automotive News",
-      "summary": "Ford dealer Brett Rodman arrested on charges he paid bribes to get school bus repair work &nbsp;&nbsp; Automotive News",
-      "text": "Ford dealer Brett Rodman arrested on charges he paid bribes to get school bus repair work &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdGRhTnYzMWRYWktWQzBkMzVwbDl4WjBlX1pub2tJUkRUVXhKM2dZU0t6YVBOUVpVeXczY1JIMVpJSl90dlM2dHJyMEYxVURPWTJRTmIyTUZIY3N6QjlYNFlWdTFGSjMwNWJ2dXhlMlBlemNMRlJmcjIxY3JrZmdJekQ5aThsbm5kaHc?oc=5",
+      "id": "google-news-automotive-news-jaguar-type-01-5-cool-things-automotive-news",
+      "title": "Jaguar Type 01: 5 Cool Things - Automotive News",
+      "summary": "Jaguar Type 01: 5 Cool Things &nbsp;&nbsp; Automotive News",
+      "text": "Jaguar Type 01: 5 Cool Things &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLVdIOGdOU05vTVlJZHd1QXVEZ2kybFYxeE90WjVYMGljX2gtTkhCN2pSZXFvcnUxTmozdGlkVU9ndmZoZGxZc2FrWlY0SHZtSUY3LWtyUndMbDhsWkxRYU9iVmRDY2lJRkh6R1RMYTM1OUwtY0NZWTRQUmdCU1NoUEh1Z2dLeGs?oc=5",
       "date": "Wed, 23 Dec 2026 11:00:00 GMT",
       "source": "Google News · Automotive News",
       "category": "AUTOMOTIVE",
@@ -976,9 +995,9 @@
         "Automotive"
       ],
       "novelty_score": 42,
-      "momentum_score": 40,
+      "momentum_score": 79,
       "confidence_score": 78,
-      "signal_score": 50
+      "signal_score": 64
     },
     {
       "id": "google-news-automotive-news-dealers-turn-to-f-i-boot-camps-as-front-end-profits-fall-automotive-news",
@@ -1038,25 +1057,6 @@
       "signal_score": 65
     },
     {
-      "id": "wired-the-internet-is-barreling-toward-cyber-conflict-hell",
-      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
-      "date": "Wed, 23 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 56,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
       "id": "wired-the-waymo-wars-are-just-beginning",
       "title": "The Waymo Wars Are Just Beginning",
       "summary": "Source item available; open the source for details.",
@@ -1074,6 +1074,25 @@
       "momentum_score": 54,
       "confidence_score": 78,
       "signal_score": 55
+    },
+    {
+      "id": "wired-the-internet-is-barreling-toward-cyber-conflict-hell",
+      "title": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "summary": "Source item available; open the source for details.",
+      "text": "",
+      "link": "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/",
+      "date": "Wed, 23 Dec 2026 11:00:00 +0000",
+      "source": "Wired",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 56,
+      "confidence_score": 78,
+      "signal_score": 56
     },
     {
       "id": "wired-bose-lifestyle-ultra-speaker-review-modern-makeover",
@@ -2328,6 +2347,25 @@
       "signal_score": 53
     },
     {
+      "id": "google-news-sae-international-saej1075-automotive-engineering-1975-10-01-sae-international",
+      "title": "SAEJ1075 : Automotive Engineering 1975-10-01 - SAE International",
+      "summary": "SAEJ1075 : Automotive Engineering 1975-10-01 &nbsp;&nbsp; SAE International",
+      "text": "SAEJ1075 : Automotive Engineering 1975-10-01 &nbsp;&nbsp; SAE International",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xTXZyRWgyUlRCNU13ZmJMNzRNemtTRFl5YkFQOWNZYkREYk1YNm44TXBLVzF2TjZuRkk1MGNhRlFuSUpsZzRnYnZfdHljcC1ZNzB2Sm1PbTdiRGxkVzBjTDJjR21XckwwT1dPc1lPakt2UzZWcnF6eUNoOTltQXM?oc=5",
+      "date": "Tue, 30 Sep 1975 07:00:00 GMT",
+      "source": "Google News · SAE International",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 60,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
       "id": "google-news-software-defined-vehicles-software-defined-vehicle-architecture-a-guide-for-automotive-oems-the-auto-channel",
       "title": "Software Defined Vehicle Architecture: A Guide for Automotive OEMs - The Auto Channel",
       "summary": "Software Defined Vehicle Architecture: A Guide for Automotive OEMs &nbsp;&nbsp; The Auto Channel",
@@ -2618,25 +2656,6 @@
       "signal_score": 54
     },
     {
-      "id": "ars-technica-unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws",
-      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "text": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-      "date": "Tue, 22 Dec 2026 20:54:28 +0000",
-      "source": "Ars Technica",
-      "category": "TECH",
-      "topic": "Robotics",
-      "kind_label": "RSS",
-      "tags": [
-        "Robotics"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 44,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
       "id": "techcrunch-ai-agents-are-asking-questions-about-their-consciousness",
       "title": "AI agents are asking questions about their consciousness",
       "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
@@ -2711,25 +2730,6 @@
       "momentum_score": 63,
       "confidence_score": 78,
       "signal_score": 58
-    },
-    {
-      "id": "wired-silicon-valley-s-most-well-connected-chip-ceo-is-expanding-his-empire",
-      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
-      "date": "Tue, 22 Dec 2026 17:27:10 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Semiconductors",
-      "kind_label": "RSS",
-      "tags": [
-        "Semiconductors"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 41,
-      "confidence_score": 78,
-      "signal_score": 51
     },
     {
       "id": "techcrunch-uber-and-weride-expand-self-driving-vehicle-partnership-to-london",
@@ -2998,25 +2998,6 @@
       "signal_score": 63
     },
     {
-      "id": "wired-6-best-android-tablets-in-2026-samsung-tcl-amazon-and-more",
-      "title": "6 Best Android Tablets in 2026: Samsung, TCL, Amazon, and More",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/the-best-android-tablets/",
-      "date": "Tue, 22 Dec 2026 12:30:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 56,
-      "confidence_score": 78,
-      "signal_score": 56
-    },
-    {
       "id": "google-news-automotive-news-dealership-buyers-growing-selective-in-2026-with-bigger-deals-fewer-transactions-automotive-news",
       "title": "Dealership buyers growing selective in 2026 with bigger deals, fewer transactions - Automotive News",
       "summary": "Dealership buyers growing selective in 2026 with bigger deals, fewer transactions &nbsp;&nbsp; Automotive News",
@@ -3034,25 +3015,6 @@
       "momentum_score": 72,
       "confidence_score": 78,
       "signal_score": 62
-    },
-    {
-      "id": "wired-i-don-t-have-to-touch-my-toilet-and-neither-should-you",
-      "title": "I Don’t Have to Touch My Toilet, and Neither Should You",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/i-dont-have-to-touch-my-toilet-and-neither-should-you/",
-      "date": "Tue, 22 Dec 2026 12:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 45,
-      "confidence_score": 78,
-      "signal_score": 52
     },
     {
       "id": "google-news-automotive-news-stellantis-extends-french-factory-shutdowns-as-inventories-mount-automotive-news",
@@ -3112,44 +3074,6 @@
       "signal_score": 57
     },
     {
-      "id": "wired-workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers",
-      "title": "Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/",
-      "date": "Tue, 22 Dec 2026 11:30:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 75,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "wired-the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration",
-      "title": "The USAID Files Are Turning Into a Debacle for the Trump Administration",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/",
-      "date": "Tue, 22 Dec 2026 11:15:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 64,
-      "confidence_score": 78,
-      "signal_score": 59
-    },
-    {
       "id": "google-news-automotive-news-tesla-cybercab-hits-the-beach-in-miami-where-cyclist-stops-it-on-pedestrian-only-walkway-automotive-news",
       "title": "Tesla Cybercab hits the beach in Miami, where cyclist stops it on pedestrian-only walkway - Automotive News",
       "summary": "Tesla Cybercab hits the beach in Miami, where cyclist stops it on pedestrian-only walkway &nbsp;&nbsp; Automotive News",
@@ -3186,25 +3110,6 @@
       "momentum_score": 41,
       "confidence_score": 78,
       "signal_score": 51
-    },
-    {
-      "id": "wired-maga-is-dead-the-battle-for-america-first-has-begun",
-      "title": "MAGA Is Dead. The Battle for ‘America First’ Has Begun",
-      "summary": "Source item available; open the source for details.",
-      "text": "",
-      "link": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
-      "date": "Tue, 22 Dec 2026 11:00:00 +0000",
-      "source": "Wired",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 53,
-      "confidence_score": 78,
-      "signal_score": 55
     },
     {
       "id": "mit-news-research-the-top-10-mit-discoveries-of-2026",
@@ -5244,6 +5149,25 @@
       "signal_score": 63
     },
     {
+      "id": "google-news-vehicle-connectivity-report-identifies-telecom-provider-connected-car-opportunities-telecompetitor",
+      "title": "Report Identifies Telecom Provider Connected Car Opportunities - Telecompetitor",
+      "summary": "Report Identifies Telecom Provider Connected Car Opportunities &nbsp;&nbsp; Telecompetitor",
+      "text": "Report Identifies Telecom Provider Connected Car Opportunities &nbsp;&nbsp; Telecompetitor",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW4xeGdhMDFvdmlSeTF3NXFCT1BDcnUzdmF5Rk1BamxVQXJDZmdTeXNpUi12VnRsYkNVT3VpOU13eW1lNFFPb2d2eVdUS0ktTklPVjFISnJNbTdlM3FHS2ZXSlB2RUZiLTg3UUpGRE5rbE41WS1QS21neWJ5ZzRhV0xINTFXS0d1LWxsNl91TlBEakE5d0FuTkpR?oc=5",
+      "date": "Thu, 16 Sep 2021 07:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 65,
+      "confidence_score": 78,
+      "signal_score": 59
+    },
+    {
       "id": "google-news-pwc-automotive-electric-vehicle-sales-review-q2-2025-pwc-and-strategy-pwc",
       "title": "Electric Vehicle Sales Review Q2-2025 | PwC and Strategy& - PwC",
       "summary": "Electric Vehicle Sales Review Q2-2025 | PwC and Strategy& &nbsp;&nbsp; PwC",
@@ -5763,6 +5687,83 @@
       "momentum_score": 60,
       "confidence_score": 78,
       "signal_score": 63
+    },
+    {
+      "id": "google-news-bain-mobility-when-less-is-more-shifting-gears-in-automotive-r-d-bain-company",
+      "title": "When Less Is More: Shifting Gears in Automotive R&D - Bain & Company",
+      "summary": "When Less Is More: Shifting Gears in Automotive R&D &nbsp;&nbsp; Bain & Company",
+      "text": "When Less Is More: Shifting Gears in Automotive R&D &nbsp;&nbsp; Bain & Company",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdjk4UzZFTmEyaU1LMnBacGRLWUVjd09XQWRXTlFQcklnbVJaLWFJQW55cDRHTXJxLTNOMjZrZkZmQXpBMHJrTmJUNi1NOUlNSms3dW1VVjBLNXRNWHpUNVFacF96cFJqcEZ4MHMxZkExV1RpNFAyWlFMT0JIQjJoRVhBMDNXR1J4VWMwcW13?oc=5",
+      "date": "Thu, 06 Feb 2025 08:00:00 GMT",
+      "source": "Google News · Bain Mobility",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 61,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "google-news-university-automotive-research-clemson-university-unveils-deep-orange-17-a-solar-integrated-energy-positive-electric-vehicle-clemson-news",
+      "title": "Clemson University unveils Deep Orange 17, a solar-integrated, energy-positive electric vehicle - Clemson News",
+      "summary": "Clemson University unveils Deep Orange 17, a solar-integrated, energy-positive electric vehicle &nbsp;&nbsp; Clemson News",
+      "text": "Clemson University unveils Deep Orange 17, a solar-integrated, energy-positive electric vehicle &nbsp;&nbsp; Clemson News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbkNrcC1wSDNNTFk3aHlxUnB4bV9LVThrYXpTYVgxeUpXUmtoM0EtMXY3UUJJZlJ4YnFidzJ0TFNiV3pFWjF6TnZ6ZXJ2UXVXcG9nZWM1eTBBY0gtOXRsdUVWeVVmTjF1aU9ycWpHRGVnbFpTV0NOMHl4M0MxSXYtZW91YzBtQklOeS1HQ0JJTVlJaXdqaHZITGFjR3ZHNk9OcktRTXg2b1RFYXVCNjJ5eEJGSlRkVl9IQjMw?oc=5",
+      "date": "Thu, 06 Aug 2026 07:00:00 GMT",
+      "source": "Google News · University Automotive Research",
+      "category": "AUTOMOTIVE",
+      "topic": "Energy",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "Energy"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 77,
+      "confidence_score": 78,
+      "signal_score": 66
+    },
+    {
+      "id": "google-news-university-automotive-research-uc-davis-engineers-join-civicprogress-challenge-to-advance-inclusive-mobility-uc-davis-college-of-engineeri",
+      "title": "UC Davis Engineers Join CivicProgress Challenge to Advance Inclusive Mobility - UC Davis College of Engineering",
+      "summary": "UC Davis Engineers Join CivicProgress Challenge to Advance Inclusive Mobility &nbsp;&nbsp; UC Davis College of Engineering",
+      "text": "UC Davis Engineers Join CivicProgress Challenge to Advance Inclusive Mobility &nbsp;&nbsp; UC Davis College of Engineering",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNblRhcGZIdEpnOEpmUVR5YUV5SldKMzdLLVI1ZlhHQnVZOHlHdWhidFdCZHFDRk9kX1pqVzkxSUJ6SXF5bVh1WGlMdVVzdzdHcVZhTE1fcTZCblFtM2s5ZGF5VE1XYllTWjRGVDRyOTczc29DZG9BWEdSaVZjekoxb0FaNHdXUHpURVBTX1BEMjJ3MDVzbUltbG5pRURQVENIQzNFVGJGX00yNHZtWlZGVA?oc=5",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "Google News · University Automotive Research",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 61,
+      "confidence_score": 78,
+      "signal_score": 58
+    },
+    {
+      "id": "google-news-university-automotive-research-digitalization-and-ai-in-vehicle-development-magna-international",
+      "title": "Digitalization and AI in Vehicle Development - Magna International",
+      "summary": "Digitalization and AI in Vehicle Development &nbsp;&nbsp; Magna International",
+      "text": "Digitalization and AI in Vehicle Development &nbsp;&nbsp; Magna International",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdmZkWmRXUjZib3FUZ21RZktTNHhWc1BvR2ZmTFpKWVVHaE9hQXJpQldzLUJqeWRFVFVXZHNFRVp4SGNQSHlUSmlpT1Q2dlNCMFNoVXVPSUlPc0RoQUo1TmwyaTVfTTBBQmpmcFc2SklkMU0wQlZTQ0ktUFMzY0tjak5VNlprcE81ckF1YzlFdU5jY3AzTm0zTk5OcUUzZkpGdmtNRUsxRjV4RUZPMjJOekRR?oc=5",
+      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "source": "Google News · University Automotive Research",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 47,
+      "confidence_score": 78,
+      "signal_score": 53
     }
   ],
   "health": [
@@ -5773,8 +5774,9 @@
     },
     {
       "name": "Nature",
-      "ok": true,
-      "count": 24
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 503: Backend is unhealthy"
     },
     {
       "name": "IEEE Spectrum",
