@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-29T21:14:08.800429+00:00",
+  "generated_at": "2026-12-30T02:44:13.751917+00:00",
   "items": [
     {
       "id": "google-news-sae-technical-papers-2025-01-7321-effective-aperture-determination-for-efficient-vehicle-mounted-antennas-measurement-via-spherical-wave-e",
@@ -79,6 +79,25 @@
       "momentum_score": 49,
       "confidence_score": 78,
       "signal_score": 53
+    },
+    {
+      "id": "techcrunch-meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "text": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "date": "Wed, 30 Dec 2026 00:02:26 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Tech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 59,
+      "confidence_score": 78,
+      "signal_score": 57
     },
     {
       "id": "mit-news-electric-vehicles-burning-things-to-make-things",
@@ -255,25 +274,6 @@
       "momentum_score": 69,
       "confidence_score": 78,
       "signal_score": 63
-    },
-    {
-      "id": "google-news-vehicle-connectivity-verizon-inks-first-5g-automotive-deal-with-audi-fierce-network",
-      "title": "Verizon inks first 5G automotive deal with Audi - Fierce Network",
-      "summary": "Verizon inks first 5G automotive deal with Audi &nbsp;&nbsp; Fierce Network",
-      "text": "Verizon inks first 5G automotive deal with Audi &nbsp;&nbsp; Fierce Network",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPX2huTmx0ZXQ3RjF3cjN3d0lPOUY0cEFjVklPZWtlbk5lWWllVEFaMjdXWGJvSV9XRUQ5NXl1OUFiOEdpMzEya2dqdG96M0llU3RxVnFPdVJ0SGNlNTFDMklRN0xOVmpZdnI1QzRPYmZYSlRueWI5VWlocldOaWgwa2ZB?oc=5",
-      "date": "Wed, 23 Feb 2022 08:00:00 GMT",
-      "source": "Google News · Vehicle Connectivity",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 43,
-      "confidence_score": 78,
-      "signal_score": 51
     },
     {
       "id": "ars-technica-in-memoriam-our-top-12-clint-eastwood-films",
@@ -485,25 +485,6 @@
       "signal_score": 66
     },
     {
-      "id": "google-news-automotive-news-ai-car-shopping-agents-raise-broker-liability-questions-for-dealers-automotive-news",
-      "title": "AI car-shopping agents raise broker, liability questions for dealers - Automotive News",
-      "summary": "AI car-shopping agents raise broker, liability questions for dealers &nbsp;&nbsp; Automotive News",
-      "text": "AI car-shopping agents raise broker, liability questions for dealers &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02UGFoT05acUZtNjliVFhqUnJ6dk1ZNFBfNlFSN3A5MGs5aTFnTzRwVk1SNG14eFJtV2N5ZHR6WWk3UzdUNk1oM1V1MGlpeHBVaHZYcVdoQkFFZ1pfNVVIWTQ5UnR5Y0VZMnlieW1Dc1hUOUI2RjVLUDU2NA?oc=5",
-      "date": "Wed, 23 Dec 2026 13:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 58,
-      "confidence_score": 78,
-      "signal_score": 57
-    },
-    {
       "id": "mit-news-research-physicists-use-light-to-see-an-atom-without-actually-illuminating-it",
       "title": "Physicists use light to “see” an atom, without actually illuminating it",
       "summary": "Offering a nondestructive way to measure an atom’s quantum state, the technique could speed up the read-out step in future quantum computers.",
@@ -674,44 +655,6 @@
       "momentum_score": 60,
       "confidence_score": 78,
       "signal_score": 57
-    },
-    {
-      "id": "google-news-university-automotive-research-kookmin-university-teams-up-with-dspace-korea-to-train-future-mobility-specialists-the-korea-times",
-      "title": "Kookmin University teams up with dSPACE Korea to train future mobility specialists - The Korea Times",
-      "summary": "Kookmin University teams up with dSPACE Korea to train future mobility specialists &nbsp;&nbsp; The Korea Times",
-      "text": "Kookmin University teams up with dSPACE Korea to train future mobility specialists &nbsp;&nbsp; The Korea Times",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY203NjU5SjNLd3pRaTk4RXBEMjBsN3FEbHl6TF9NRFNvclkyYVJkQk5STXFyV2NtVElSQ0haSGwyaWhMcEZoMEY1dFA4dEEwRVNZeDdrUjhQLUxyZUNpbjk1U1R6eVR2VHdaZkpUQmhpUVhJZnVwQmUwaEhZQzhsOFhoOTdUM080U2xDYlIzcm1mR2hEVzE3MmEzRGVMOU5fdXh5TUlHUnVNaGZ3V3VRNkZvcEEtYVVEUGZJQk5QUFBZeVZTWjdNNjZUTmZZajg4V0FhcTVWRE_SAd4BQVVfeXFMTVFfU3BRdGdTWGlxNmJQYXY4VERWY3J4RkxXUXRSR3FGQ29RQ1RMaDcxWWpFMlV0aVZtdnFoVjU0dVlLdE5SMC11X0dISi14cjg2QlNaRGVUUE5EcW1NZ1JqMmZ0ODRuQmhfVGt0djdscXhjOG04WW9nYnV3OUszcnp1RjBETDlTY1VLNmV4RW1TTXR5aHEwbHVYYThfVFRfQzRkc2JiMkdXd0xEZmxBdi1nVFNxQzY0ZnRLOVJ0Uk42RXBMdDJHajFpQzhyUmZIT0tqMEcwTmZub1Ezak9R?oc=5",
-      "date": "Wed, 23 Dec 2026 05:25:03 GMT",
-      "source": "Google News · University Automotive Research",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 53,
-      "confidence_score": 78,
-      "signal_score": 55
-    },
-    {
-      "id": "google-news-software-defined-vehicles-automakers-gain-more-repair-control-as-vehicles-become-software-defined-automotive-news",
-      "title": "Automakers gain more repair control as vehicles become software-defined - Automotive News",
-      "summary": "Automakers gain more repair control as vehicles become software-defined &nbsp;&nbsp; Automotive News",
-      "text": "Automakers gain more repair control as vehicles become software-defined &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdVplcmxmNXg3LWxHc25PRWM0blVGTTlSeGROa1BVVVZtVTBoelRMR3A0bjh3M0tIc0h5eE9ERVFUMmdwSWZsSHp2Q2t0YmdBak52cXZ2N29PcU9neU9JUE82LW9MdU92a0QtUUtWVjJTMExXMVRXTWpCZzA1S29RQkxfS1JtQTJT?oc=5",
-      "date": "Wed, 22 Jul 2026 07:00:00 GMT",
-      "source": "Google News · Software-Defined Vehicles",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 54,
-      "confidence_score": 78,
-      "signal_score": 55
     },
     {
       "id": "google-news-bain-mobility-global-auto-consumer-survey-regional-trends-in-a-changing-world-bain-company",
@@ -1735,25 +1678,6 @@
       "signal_score": 62
     },
     {
-      "id": "google-news-sae-international-25autp06-automotive-engineering-june-2025-sae-international",
-      "title": "25AUTP06 : Automotive Engineering: June 2025 - SAE International",
-      "summary": "25AUTP06 : Automotive Engineering: June 2025 &nbsp;&nbsp; SAE International",
-      "text": "25AUTP06 : Automotive Engineering: June 2025 &nbsp;&nbsp; SAE International",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hYmRvdzNEMENDYUFZQXhwcU13RnRpVXprRUVZVG9Kd05DUG9jcldNMWw2TmlSVnhxRkFQaFJnNTE1dThsVlNTdkJad2oyVEZhNUtkSHk0QmlIRTNsSjNVYnBxNjZZbGhRRVRlUVo5aWtDcFRGdEhfMUtxM2hKdw?oc=5",
-      "date": "Wed, 04 Jun 2025 07:00:00 GMT",
-      "source": "Google News · SAE International",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 46,
-      "confidence_score": 78,
-      "signal_score": 52
-    },
-    {
       "id": "google-news-vehicle-connectivity-new-univity-satellite-constellation-targets-5g-for-v2x-in-europe-traffic-technology-today",
       "title": "New Univity satellite constellation targets 5G for V2X in Europe - Traffic Technology Today",
       "summary": "New Univity satellite constellation targets 5G for V2X in Europe &nbsp;&nbsp; Traffic Technology Today",
@@ -1890,6 +1814,26 @@
       "signal_score": 54
     },
     {
+      "id": "techcrunch-we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "text": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "date": "Tue, 29 Dec 2026 23:23:56 +0000",
+      "source": "TechCrunch",
+      "category": "TECH",
+      "topic": "Tech",
+      "kind_label": "RSS",
+      "tags": [
+        "Cybersecurity",
+        "Control"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 59,
+      "confidence_score": 78,
+      "signal_score": 60
+    },
+    {
       "id": "ars-technica-politics-overrules-personal-experience-partisanship-and-antidepressants",
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
@@ -1911,8 +1855,8 @@
     {
       "id": "techcrunch-xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
       "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "text": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "text": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "date": "Tue, 29 Dec 2026 20:15:00 +0000",
       "source": "TechCrunch",
@@ -1946,6 +1890,25 @@
       "momentum_score": 80,
       "confidence_score": 78,
       "signal_score": 64
+    },
+    {
+      "id": "ieee-spectrum-teen-mentors-open-the-door-to-stem-research",
+      "title": "Teen Mentors Open the Door to STEM Research",
+      "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access t",
+      "text": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is within their reach, regardless of experience or access t",
+      "link": "https://spectrum.ieee.org/teen-mentors-stem-research",
+      "date": "Tue, 29 Dec 2026 19:00:03 +0000",
+      "source": "IEEE Spectrum",
+      "category": "TECH",
+      "topic": "Healthcare",
+      "kind_label": "RSS",
+      "tags": [
+        "Biotech"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 50,
+      "confidence_score": 78,
+      "signal_score": 54
     },
     {
       "id": "ars-technica-eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel",
@@ -2099,6 +2062,25 @@
       "momentum_score": 48,
       "confidence_score": 78,
       "signal_score": 53
+    },
+    {
+      "id": "google-news-automotive-news-byd-s-low-cost-advantage-faces-test-as-it-expands-production-in-europe-automotive-news",
+      "title": "BYD’s low-cost advantage faces test as it expands production in Europe - Automotive News",
+      "summary": "BYD’s low-cost advantage faces test as it expands production in Europe &nbsp;&nbsp; Automotive News",
+      "text": "BYD’s low-cost advantage faces test as it expands production in Europe &nbsp;&nbsp; Automotive News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0ZCc0QxYTgxVlpBSGxYMFZPUTU3VjF5M01PR0JFNnVvN0VkZ1dQRG1oUE5ZbHlsQ0lacU1lLUt4b1o3YmVCY1NzUzYzY2t2N0ZMQTFyWHNSeVI3LS1pYXgzRUhoNmh5V2xLSG5GakpXZFdEZ0hTbWFHQXNsQWJJejRpQkRheUxkbEsyb0hR?oc=5",
+      "date": "Tue, 29 Dec 2026 12:19:00 GMT",
+      "source": "Google News · Automotive News",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 40,
+      "confidence_score": 78,
+      "signal_score": 50
     },
     {
       "id": "ars-technica-film-technica-our-top-picks-for-the-best-films-of-2026",
@@ -2731,25 +2713,6 @@
       "momentum_score": 60,
       "confidence_score": 78,
       "signal_score": 57
-    },
-    {
-      "id": "google-news-automotive-news-sports-cars-evs-and-crossovers-dominate-roster-of-models-discontinued-in-2026-automotive-news",
-      "title": "Sports cars, EVs and crossovers dominate roster of models discontinued in 2026 - Automotive News",
-      "summary": "Sports cars, EVs and crossovers dominate roster of models discontinued in 2026 &nbsp;&nbsp; Automotive News",
-      "text": "Sports cars, EVs and crossovers dominate roster of models discontinued in 2026 &nbsp;&nbsp; Automotive News",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9SeWUtMVppMGNVTnJvallQb2hHLU1sTzhkQkhQdjBPNDhEM2hRWTZiaXV4TkJNZVZvdW1VY3dKTG5BWi12UEY0SmJ0NGpLZmxxTy1QNWd5bGpQSzhWUlFoZ1Nfckw0dTRHam9wNU1BNjV0MFY2VzZjbE4tRGxWZw?oc=5",
-      "date": "Tue, 22 Dec 2026 11:00:00 GMT",
-      "source": "Google News · Automotive News",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 41,
-      "confidence_score": 78,
-      "signal_score": 51
     },
     {
       "id": "mit-news-research-the-top-10-mit-discoveries-of-2026",
@@ -3428,6 +3391,25 @@
       "signal_score": 64
     },
     {
+      "id": "google-news-vehicle-connectivity-planning-for-tomorrow-s-mobility-with-5g-and-c-v2x-cubic3",
+      "title": "Planning for tomorrow’s mobility with 5G and C-V2X - Cubic3",
+      "summary": "Planning for tomorrow’s mobility with 5G and C-V2X &nbsp;&nbsp; Cubic3",
+      "text": "Planning for tomorrow’s mobility with 5G and C-V2X &nbsp;&nbsp; Cubic3",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSldRODF5V3k4QTlVNHNOUHlKQVU3cVBMaHZubDlLQ3F2b19PSzNmcWJBVGhfeVJlTTB1cEdzd21jZFROVVE1V1BySV8zV2tRektMNDJ4VmltTGtOS20ycGFnb2lmNHJRWEI4QkNMWTMyRzNUc1c0MlF5aEFaUDdmYW9ma00?oc=5",
+      "date": "Tue, 10 Aug 2021 07:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 55,
+      "confidence_score": 78,
+      "signal_score": 56
+    },
+    {
       "id": "google-news-bain-mobility-electric-vehicles-the-profit-puzzle-for-us-manufacturers-bain-company",
       "title": "Electric Vehicles: The Profit Puzzle for US Manufacturers - Bain & Company",
       "summary": "Electric Vehicles: The Profit Puzzle for US Manufacturers &nbsp;&nbsp; Bain & Company",
@@ -3483,25 +3465,6 @@
       "momentum_score": 50,
       "confidence_score": 78,
       "signal_score": 54
-    },
-    {
-      "id": "google-news-university-automotive-research-tcs-becomes-first-si-to-deploy-mistral-s-physics-ai-for-automotive-crash-engineering-the-futurum-group",
-      "title": "TCS Becomes First SI to Deploy Mistral's Physics AI for Automotive Crash Engineering - The Futurum Group",
-      "summary": "TCS Becomes First SI to Deploy Mistral's Physics AI for Automotive Crash Engineering &nbsp;&nbsp; The Futurum Group",
-      "text": "TCS Becomes First SI to Deploy Mistral's Physics AI for Automotive Crash Engineering &nbsp;&nbsp; The Futurum Group",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX2ZBRHY5OHk2VUtCOFNlamJLdGtONmpQa0xkT3hxb2NuamtFWDZOUVhfckZvc21mWEtGWHZkaVBzdmxQdEVJTmphb1p6Sl9ZcEppXzFxTl9ORm5BVTBXSnZ2akxhUmt0SUtKaVhEWkJuZ09ZME9yancxbkVJVVlZd2pVcmQwUTBxOHdZSG1fZklLZk9tMmM3QnFQRTBvVTYyanZ1aDRYNFl2TUhaYU15Sm82Q0xOaEhyNmc?oc=5",
-      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
-      "source": "Google News · University Automotive Research",
-      "category": "AUTOMOTIVE",
-      "topic": "Automotive",
-      "kind_label": "RSS",
-      "tags": [
-        "Automotive"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 78,
-      "confidence_score": 78,
-      "signal_score": 64
     },
     {
       "id": "google-news-sae-technical-papers-a-detailed-reaction-kinetics-based-calculation-tool-for-internal-combustion-engine-related-ignition-processes-sae-mob",
@@ -4372,6 +4335,25 @@
       "signal_score": 51
     },
     {
+      "id": "google-news-vehicle-connectivity-driving-the-future-how-5g-is-pioneering-the-automotive-industry-telecomtv",
+      "title": "Driving the future: How 5G is pioneering the automotive industry - TelecomTV",
+      "summary": "Driving the future: How 5G is pioneering the automotive industry &nbsp;&nbsp; TelecomTV",
+      "text": "Driving the future: How 5G is pioneering the automotive industry &nbsp;&nbsp; TelecomTV",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPV1B5dlZjZExFQ0NmWWk5UFVVZ1poMUswcVJ6OHJPeTEzN0VEdXRkbVdEOU9wX251NVFzd2lJV01YS1lvSUZfWnEzc25UWmUtamhMb1lMcjRaTnZTc0VHdDd2a2hjOS1oZlZEQ0ROMTNtVHd3bVVwY0VCSWR1Z0ZCTmtHbGM5SHN3YVI5bmZHSFlXX1hHRDJDU0dTSmg1NS1CdTh3QTNCMzZpbDFqazZFWUZGb3Y3QdIBuwFBVV95cUxQcDExZG5ITEJSV0VSb1FBN2t0MTlrTjJZZ0FZdGpnT2pjamliNzJjNHphMEExRWRrNzUwMm5EUkxjZjVUckR2SGdBbHNGQ1BzUllYODZmQmFwdDNBS0Y4RmRpTmJfYndBNUpWTzBISjdRb1JvdVZjUHdHcHkwQzZ3QjJyXzFrdHNWZHFzaDI1YWw4MmRFcW5HVXNraW85b1ZHdEprbjFJallFN29hbk9ZYWpyTEFpNm1STWRV?oc=5",
+      "date": "Thu, 21 Aug 2025 07:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 58,
+      "confidence_score": 78,
+      "signal_score": 57
+    },
+    {
       "id": "mit-news-electric-vehicles-rooftop-panels-ev-chargers-and-smart-thermostats-could-chip-in-to-boost-power-grid-resilience",
       "title": "Rooftop panels, EV chargers, and smart thermostats could chip in to boost power grid resilience",
       "summary": "MIT engineers propose a new “local electricity market” to tap into the power potential of homeowners’ grid-edge devices.",
@@ -5198,6 +5180,25 @@
       "signal_score": 51
     },
     {
+      "id": "google-news-vehicle-connectivity-5gaa-demonstrates-the-future-of-driving-in-the-u-s-from-tolling-to-satellite-connectivity-viasat",
+      "title": "5GAA Demonstrates the Future of Driving in the U.S.: from Tolling to Satellite Connectivity - Viasat",
+      "summary": "5GAA Demonstrates the Future of Driving in the U.S.: from Tolling to Satellite Connectivity &nbsp;&nbsp; Viasat",
+      "text": "5GAA Demonstrates the Future of Driving in the U.S.: from Tolling to Satellite Connectivity &nbsp;&nbsp; Viasat",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMWpFZWpJamhhRXFGaFcxZ1JhakIzUnJPdEFzbmFnLXZzVXp3VHVmdU1COHM2OXg4TmtQTE9tdGNyU0tZTUkwSmRjTzQ0WmV5WHEtc3BRSjR3YmhvTVJuYlFwN0JWZlNCMTV3NUhtOXpHeTVsbl9vN2MtWG1IV1pfVjk4RU16OW03NjFXRzdjdEQ2S0daRDVYVXJid3V6TE8wWEJDWTl0d3c3alc0YXhBNXhITnpHdw?oc=5",
+      "date": "Thu, 05 Feb 2026 08:00:00 GMT",
+      "source": "Google News · Vehicle Connectivity",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 51,
+      "confidence_score": 78,
+      "signal_score": 54
+    },
+    {
       "id": "mit-news-electric-vehicles-want-to-design-the-car-of-the-future-here-are-8-000-designs-to-get-you-started",
       "title": "Want to design the car of the future? Here are 8,000 designs to get you started.",
       "summary": "MIT engineers developed the largest open-source dataset of car designs, including their aerodynamics, that could speed design of eco-friendly cars and electric vehicles.",
@@ -5425,44 +5426,6 @@
       "momentum_score": 77,
       "confidence_score": 78,
       "signal_score": 63
-    },
-    {
-      "id": "techcrunch-elizabeth-holmes-has-a-new-legal-team",
-      "title": "Elizabeth Holmes has a new legal team",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "text": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "date": "Sun, 27 Dec 2026 20:46:37 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 76,
-      "confidence_score": 78,
-      "signal_score": 63
-    },
-    {
-      "id": "techcrunch-google-says-it-s-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "text": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "date": "Sun, 27 Dec 2026 19:32:22 +0000",
-      "source": "TechCrunch",
-      "category": "TECH",
-      "topic": "Tech",
-      "kind_label": "RSS",
-      "tags": [
-        "Tech"
-      ],
-      "novelty_score": 42,
-      "momentum_score": 74,
-      "confidence_score": 78,
-      "signal_score": 62
     },
     {
       "id": "ieee-spectrum-a-flying-wing-jet-speeds-toward-a-2027-first-flight",
@@ -5712,6 +5675,26 @@
       "signal_score": 63
     },
     {
+      "id": "google-news-software-defined-vehicles-subaru-targets-software-defined-vehicle-launch-for-late-2020s-plans-to-cut-development-times-by-40-reuters",
+      "title": "Subaru targets software-defined vehicle launch for late 2020s, plans to cut development times by 40% - Reuters",
+      "summary": "Subaru targets software-defined vehicle launch for late 2020s, plans to cut development times by 40% &nbsp;&nbsp; Reuters",
+      "text": "Subaru targets software-defined vehicle launch for late 2020s, plans to cut development times by 40% &nbsp;&nbsp; Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaE1TTVJuVXoydWdtTWE5b3RzTmdQQkZodDJiRUJnaC15amw2TTBFRVoySzdHcS1CVHBCUE0wdFh4OFJVR2MtSTFUblJOcEota1ZuWFRtRUNiWmd1bzA3Y3ExczNmMHhueGV4MVF4eG5LWl9kZ2hVZkRuZU5WVzQyZjBJd0dXdU94eGQ3cUFzeC1JN3h5UkFWQUZ4QnM3T0ZkWlhhNEc3eGJKS081YzJrRWVwLXIwTmRId2R0S295TWhZUQ?oc=5",
+      "date": "Sun, 18 Oct 2026 07:00:00 GMT",
+      "source": "Google News · Software-Defined Vehicles",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive",
+        "SDV"
+      ],
+      "novelty_score": 49,
+      "momentum_score": 76,
+      "confidence_score": 78,
+      "signal_score": 66
+    },
+    {
       "id": "google-news-mckinsey-automotive-charging-electric-vehicle-fleets-how-to-seize-the-emerging-opportunity-mckinsey-company",
       "title": "Charging electric-vehicle fleets: How to seize the emerging opportunity - McKinsey & Company",
       "summary": "Charging electric-vehicle fleets: How to seize the emerging opportunity &nbsp;&nbsp; McKinsey & Company",
@@ -5767,6 +5750,25 @@
       "momentum_score": 83,
       "confidence_score": 78,
       "signal_score": 65
+    },
+    {
+      "id": "google-news-pwc-automotive-5th-automotive-asean-market-snaphot-feb-26-pwc",
+      "title": "5th Automotive ASEAN Market Snaphot_Feb'26 - PwC",
+      "summary": "5th Automotive ASEAN Market Snaphot_Feb'26 &nbsp;&nbsp; PwC",
+      "text": "5th Automotive ASEAN Market Snaphot_Feb'26 &nbsp;&nbsp; PwC",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbW9UOXFNbHJ6R2x5YXE2SDZOT1VWc3o3TnV2bEJtMm9LelhwLVRFa181NFZQR1NmSThxSTdpYW1NOVl3UTROMHNzUmZKbnNJdC1CUlZCLWltUFdjN2JBS1RRUEVvWGZ2MHU1R3N2d3piNmlsc3N0ZTVCRVdWZUVjcWRTX0JiLXpnOXNXNWRfMGs1UHJ0NDFmYk5BMjNoRWFjSmd3cjBVT3IyalBRNHc?oc=5",
+      "date": "Sun, 01 Mar 2026 02:59:39 GMT",
+      "source": "Google News · PwC Automotive",
+      "category": "AUTOMOTIVE",
+      "topic": "Automotive",
+      "kind_label": "RSS",
+      "tags": [
+        "Automotive"
+      ],
+      "novelty_score": 42,
+      "momentum_score": 54,
+      "confidence_score": 78,
+      "signal_score": 55
     }
   ],
   "health": [
